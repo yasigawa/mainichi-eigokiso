@@ -1,0 +1,457 @@
+# [単元の番号 なかま] の下に「英語=日本語」。0は「基本のことば」。英語が成績の目印なので、同じ英語を2回書かない。意味が2つ以上なら「、」で区切る
+[0 数]
+zero=0
+one=1
+two=2
+three=3
+four=4
+five=5
+six=6
+seven=7
+eight=8
+nine=9
+ten=10
+eleven=11
+twelve=12
+thirteen=13
+fourteen=14
+fifteen=15
+sixteen=16
+seventeen=17
+eighteen=18
+nineteen=19
+twenty=20
+thirty=30
+forty=40
+fifty=50
+sixty=60
+seventy=70
+eighty=80
+ninety=90
+hundred=100
+[0 曜日]
+Sunday=日曜日
+Monday=月曜日
+Tuesday=火曜日
+Wednesday=水曜日
+Thursday=木曜日
+Friday=金曜日
+Saturday=土曜日
+[0 月]
+January=1月
+February=2月
+March=3月
+April=4月
+May=5月
+June=6月
+July=7月
+August=8月
+September=9月
+October=10月
+November=11月
+December=12月
+[0 時]
+time=時間、時刻
+o'clock=〜時（ちょうど）
+morning=朝、午前
+afternoon=午後
+evening=夕方、晩
+night=夜
+day=日
+week=週
+month=（こよみの）月
+year=年
+today=今日
+tomorrow=明日
+yesterday=昨日
+now=今
+[0 あいさつ]
+hello=こんにちは
+goodbye=さようなら
+yes=はい
+no=いいえ
+please=どうぞ、お願いします
+thanks=ありがとう
+sorry=ごめんなさい
+hi=やあ
+oh=おお、まあ
+sure=いいですよ、もちろん
+all right=わかりました
+[2 名詞]
+cat=ネコ
+dog=イヌ
+pen=ペン
+bag=かばん
+bus=バス
+cup=カップ
+box=箱
+fish=魚
+ship=船
+cake=ケーキ
+name=名前
+bike=自転車
+nose=鼻
+tree=木
+book=本
+[3 名詞]
+friend=友達
+Japan=日本
+English=英語
+Japanese=日本語
+[4 名詞]
+student=生徒
+teacher=先生
+singer=歌手
+doctor=医者
+player=選手
+fan=ファン
+[4 形容詞]
+happy=うれしい、幸せな
+busy=忙しい
+tired=疲れた
+hungry=おなかがすいた
+fine=元気な
+new=新しい
+sleepy=眠い
+[4 代名詞]
+I=私は
+you=あなたは、あなたを
+my=私の
+your=あなたの
+[4 前置詞]
+from=〜から、〜出身の
+[7 動詞]
+like=好きである
+play=（スポーツなどを）する、演奏する
+have=持っている
+study=勉強する
+speak=話す
+drink=飲む
+eat=食べる
+read=読む
+watch=（テレビなどを）見る
+want=ほしい
+know=知っている
+walk=歩く
+go=行く
+get=手に入れる
+[7 名詞]
+tennis=テニス
+soccer=サッカー
+baseball=野球
+music=音楽
+milk=牛乳
+water=水
+breakfast=朝食
+lunch=昼食
+dinner=夕食
+math=数学
+school=学校
+piano=ピアノ
+guitar=ギター
+TV=テレビ
+[7 副詞]
+every=毎〜
+very=とても
+much=たくさん、たいへん
+[5 代名詞]
+this=これ、この
+that=あれ、あの
+he=彼は
+she=彼女は
+it=それは、それを
+[5 名詞]
+father=父
+mother=母
+brother=兄、弟
+sister=姉、妹
+classmate=同級生
+desk=机
+notebook=ノート
+picture=絵、写真
+nurse=看護師
+flower=花
+bird=鳥
+boy=男の子
+girl=女の子
+[5 形容詞]
+kind=親切な
+tall=背が高い
+cute=かわいい
+old=古い、年をとった
+[6 形容詞]
+free=ひまな
+late=遅れた
+ready=用意ができた
+cold=寒い、冷たい
+hot=暑い、熱い
+thirsty=のどがかわいた
+angry=怒った
+[6 副詞]
+not=〜でない
+here=ここに
+too=〜もまた
+[8 動詞]
+use=使う
+need=必要とする
+come=来る
+practice=練習する
+[8 名詞]
+coffee=コーヒー
+tea=お茶、紅茶
+rice=米、ごはん
+bread=パン
+dictionary=辞書
+computer=コンピューター
+phone=電話
+homework=宿題
+comic=漫画
+sport=スポーツ
+[9 名詞]
+team=チーム
+club=クラブ、部
+member=一員、メンバー
+animal=動物
+egg=卵
+song=歌
+[9 つなぐ語]
+and=〜と、そして
+but=しかし
+[9 代名詞]
+we=私たちは
+[10 名詞]
+apple=リンゴ
+orange=オレンジ
+banana=バナナ
+child=子ども
+man=男の人
+woman=女の人
+people=人々
+class=授業、クラス
+city=都市
+country=国
+watermelon=スイカ
+umbrella=かさ
+pencil=えんぴつ
+eraser=消しゴム
+money=お金
+leaf=葉
+foot=足
+tooth=歯
+pet=ペット
+[10 形容詞]
+some=いくつかの、いくらかの
+any=（疑問文・否定文で）いくつかの、少しも
+many=（数が）たくさんの
+[11 動詞]
+swim=泳ぐ
+run=走る
+sing=歌う
+dance=おどる
+cook=料理する
+ride=乗る
+write=書く
+draw=（線で絵を）かく
+jump=とぶ、ジャンプする
+help=手伝う、助ける
+open=開ける
+close=閉める
+see=見える、会う
+make=作る
+ski=スキーをする
+[11 副詞]
+high=高く
+fast=速く
+well=じょうずに
+can=〜できる
+[11 名詞]
+door=ドア
+window=窓
+curry=カレー
+[12 動詞]
+stand=立つ
+sit=すわる
+listen=聞く
+look=（注意して）見る
+wash=洗う
+stop=止まる、やめる
+start=始める
+be=（〜で）ある、（〜に）なる
+let's=〜しましょう
+[12 名詞]
+hand=手
+classroom=教室
+room=部屋
+game=試合、ゲーム
+[12 形容詞]
+careful=注意深い
+quiet=静かな
+[12 副詞]
+up=上へ
+down=下へ
+together=いっしょに
+[13 疑問詞]
+what=何
+who=だれ
+where=どこ
+when=いつ
+how=どのように、どう
+whose=だれの
+which=どちら、どれ
+[13 名詞]
+birthday=誕生日
+food=食べ物
+color=色
+season=季節
+summer=夏
+winter=冬
+station=駅
+hospital=病院
+[13 形容詞]
+red=赤い
+blue=青い
+white=白い
+black=黒い
+favorite=お気に入りの
+[13 動詞]
+live=住む
+do=する
+[14 代名詞]
+me=私を、私に
+mine=私のもの
+yours=あなたのもの
+his=彼の、彼のもの
+him=彼を、彼に
+her=彼女の、彼女を
+hers=彼女のもの
+its=それの
+our=私たちの
+us=私たちを、私たちに
+ours=私たちのもの
+they=彼らは、それらは
+their=彼らの
+them=彼らを、それらを
+theirs=彼らのもの
+[14 名詞]
+aunt=おば
+uncle=おじ
+grandfather=祖父
+grandmother=祖母
+house=家
+car=車
+dress=ドレス
+[14 動詞]
+love=大好きである
+visit=訪れる
+[15 動詞]
+teach=教える
+work=働く
+clean=そうじする
+try=ためす、やってみる
+fly=飛ぶ
+carry=運ぶ
+finish=終える
+tell=伝える、教える
+[15 名詞]
+newspaper=新聞
+park=公園
+office=会社、事務所
+bed=ベッド
+science=理科、科学
+history=歴史
+[15 副詞]
+early=早く
+often=よく、しばしば
+[16 名詞]
+meat=肉
+vegetable=野菜
+fruit=果物
+movie=映画
+store=店
+violin=バイオリン
+camera=カメラ
+job=仕事
+[17 前置詞]
+in=〜の中に
+on=〜の上に
+at=〜で、（時刻）に
+under=〜の下に
+by=〜のそばに、（乗り物）で
+near=〜の近くに
+with=〜といっしょに
+for=〜のために
+to=〜へ
+before=〜の前に
+after=〜のあとに
+about=〜について
+[17 名詞]
+table=テーブル
+chair=いす
+wall=かべ
+map=地図
+clock=（かけ）時計
+key=かぎ
+library=図書館
+train=電車
+home=家庭、家に
+spring=春
+fall=秋
+bath=入浴、ふろ
+[18 動詞]
+talk=おしゃべりする
+sleep=眠る
+wait=待つ
+take=取る、（写真を）とる
+[18 名詞]
+baby=赤ちゃん
+letter=手紙、文字
+kitchen=台所
+hat=ぼうし
+river=川
+[18 形容詞]
+long=長い
+[19 動詞]
+buy=買う
+enjoy=楽しむ
+say=言う
+give=与える
+meet=（人と）会う
+stay=滞在する
+[19 名詞]
+party=パーティー
+shop=お店
+temple=寺
+mountain=山
+sea=海
+present=贈り物
+weekend=週末
+vacation=休み、休暇
+[19 形容詞]
+last=この前の、最後の
+[19 副詞]
+ago=〜前に
+[20 名詞]
+weather=天気
+test=テスト
+beach=浜辺
+zoo=動物園
+[20 形容詞]
+sunny=晴れた
+rainy=雨の
+cloudy=くもった
+easy=簡単な
+difficult=難しい
+interesting=おもしろい、興味深い
+sick=病気の
+good=よい
+beautiful=美しい
+big=大きい
+small=小さい
+young=若い
+great=すばらしい
+nice=すてきな
+same=同じ
+[20 副詞]
+then=そのとき
+there=そこに
+so=とても、だから

@@ -1,0 +1,398 @@
+# 1 アルファベット
+@ 大文字と小文字、b・d・p・q の見分け
+= 文字は26こ
+英語の文字は、AからZまでの26こです。どの文字にも、大文字と小文字があります。
+> A a|エイ
+> B b|ビー
+> C c|スィー
+= 形がにている大文字と小文字
+C と c、O と o、S と s は、大きさがちがうだけです。まず、このなかまから覚えましょう。
+> C c|スィー
+> O o|オウ
+> S s|エス
+= 形がちがう大文字と小文字
+A と a、G と g、R と r は、形がちがいます。ペアで覚えましょう。
+> G g|ジー
+> R r|アー
+> Q q|キュー
+= b と d
+たてのぼうの右に丸があれば b、左に丸があれば d です。大文字の B から上の丸をとると、b になります。
+> b|ビー（丸は右）
+> d|ディー（丸は左）
+= p と q
+ぼうが下にのびます。丸が右なら p、左なら q です。
+> p|ピー（丸は右）
+> q|キュー（丸は左）
+W cat,dog,pen,bag,bus,cup,box,fish
+
+# 2 つづりと音
+@ cat、ship、cake などの読み方
+= 文字には「名前」と「音」がある
+c の名前は「スィー」ですが、cat の c は「ク」のように読みます。単語の中では、ふつう「音」のほうを使います。
+> cat|ネコ
+> dog|イヌ
+= 2文字で1つの音
+sh は「シュ」、ch は「チ」、th は舌を歯に軽くあてる音です。2文字で1つの音になります。
+> ship|船
+> lunch|昼食
+> three|3
+= 最後の e は読まない
+cake の最後の e は読みません。そのかわり、前の a を「エイ」と、文字の名前のとおりに読みます。
+> cake|ケーキ
+> bike|自転車
+> nose|鼻
+= 母音が2つならぶとき
+ee は「イー」、oo は「ウー」や「ウ」と読むことが多いです。
+> tree|木
+> book|本
+= 例外もある
+have は最後に e がありますが「ヘイヴ」とは読みません。決まりどおりでない単語は、そのまま覚えましょう。
+> have|持っている
+> one|1
+L cat|ネコ|a:u,o,e|dog,bus,pen|cat の a は「ア」と「エ」の間のような音です。
+L dog|イヌ|o:a,i,e|cat,bag,ship|dog の o は、口を大きくあけて「オ」に近く読みます。
+L pen|ペン|e:a,o,u|cup,box,tree|pen の e は「エ」と読みます。
+L bag|かばん|a:u,i,o|dog,nose,ship|bag の a は「ア」と「エ」の間のような音です。
+L bus|バス|u:a,i,e|box,bike,tree|bus の u は、短く「ア」と読みます。
+L cup|カップ|u:a,o,e|cake,pen,fish|cup の u は、短く「ア」と読みます。日本語につられて a と書かないようにしましょう。
+L box|箱|x:cs,ks,s|bag,bike,cup|x は1文字で「クス」と読みます。
+L ship|船|sh:s,ch,th|cup,cake,tree|sh は2文字で「シュ」と読みます。
+L fish|魚|sh:s,ch,th|bus,five,nose|最後の sh は「シュ」と読みます。
+L lunch|昼食|ch:sh,th,tch|fish,three,book|ch は「チ」と読みます。
+L three|3|th:s,sh,t|ship,cake,lunch|th は、舌を歯に軽くあてて息を出します。
+L cake|ケーキ|ke:k,ck,ki|book,bike,cat|最後の e は読みません。前の a を「エイ」と読みます。
+L name|名前|me:m,mu,mi|nose,cake,lunch|最後の e は読みません。前の a を「エイ」と読みます。
+L bike|自転車|ke:k,ku,ck|book,cake,bus|最後の e は読みません。前の i を「アイ」と読みます。
+L nose|鼻|se:s,z,zu|name,dog,bike|最後の e は読みません。前の o を「オウ」と読みます。
+L tree|木|ee:i,ii,ea|name,book,box|ee は「イー」と読みます。
+L book|本|oo:u,uu,o|box,bike,cup|oo は「ウ」や「ウー」と読みます。
+W cat,dog,pen,bag,bus,cup,box,ship,fish,lunch,three,cake,name,bike,nose,tree,book
+
+# 3 英文の書き方
+@ 大文字、単語の間、ピリオドと「?」
+= 文の最初は大文字
+英語の文は、最初の文字を大文字で書きます。
+> This is my bag.|これは私のかばんです。
+= 単語と単語の間をあける
+単語の間は、小文字1つ分くらいあけます。くっつけて書くと、1つの長い単語に見えてしまいます。
+> I like dogs.|私はイヌが好きです。
+= 文の終わりのしるし
+ふつうの文の終わりには「.」（ピリオド）をつけます。たずねる文の終わりには「?」をつけます。
+> I am happy.|私はうれしいです。
+> Are you happy?|あなたはうれしいですか。
+= いつも大文字のもの
+I（私は）は、文のどこにあっても大文字です。人の名前、国の名前、曜日、月も大文字で始めます。
+> Ken and I are friends.|ケンと私は友達です。
+> I am from Japan.|私は日本出身です。
+X I am Ken.|私はケンです。
+X This is my bag.|これは私のかばんです。
+X I like dogs.|私はイヌが好きです。
+X Are you happy?|あなたはうれしいですか。
+X She is Emi.|彼女はエミです。
+X I am from Japan.|私は日本出身です。
+X Do you like cats?|あなたはネコが好きですか。
+X This is Mike.|こちらはマイクです。
+X I study English.|私は英語を勉強します。
+X Is this your book?|これはあなたの本ですか。
+X He is my friend.|彼は私の友達です。
+X I like Sunday.|私は日曜日が好きです。
+W book,dog,cat,friend,bag,happy
+
+# 4 I am / You are
+@ 自分のことや相手のことを言う
+= I am 〜.
+「私は〜です」は I am 〜. と言います。am は「＝（イコール）」のはたらきをします。このなかまを be動詞（ビーどうし）といいます。
+> I am Ken.|私はケンです。
+> I am a student.|私は生徒です。
+= You are 〜.
+「あなたは〜です」は You are 〜. です。相手が you のときは、am ではなく are を使います。
+> You are a good player.|あなたはよい選手です。
+= 短くした形
+I am は I'm、You are は You're と短くできます。「'」は、文字を省いたしるしです。
+> I'm busy.|私は忙しいです。
+> You're kind.|あなたは親切です。
+= from で出身を言う
+I am from 〜. で「私は〜出身です」という意味になります。
+> I am from Kyoto.|私は京都出身です。
+= a をつけるもの、つけないもの
+student のように1人、2人と数えるものには a をつけます。名前や、busy のような「ようす」のことばだけのときは a をつけません。
+> I am a teacher.|私は先生です。
+> I am tired.|私は疲れています。
+S1 I am a student.|私は生徒です。|am:are,is,do|I（私は）のあとの be動詞は am です。
+S1 You are a doctor.|あなたは医者です。|are:am,is,do|you（あなたは）のあとの be動詞は are です。
+S1 I am from Kyoto.|私は京都出身です。|from:am,is,like|「〜出身です」は be動詞＋from 〜 で表します。
+S1 You are tired.|あなたは疲れています。|are:am,is,do|「疲れている」というようすも be動詞で表します。you のときは are です。
+S1 I am hungry.|私はおなかがすいています。|am:are,is,have|「おなかがすいている」は am hungry です。have は使いません。
+S2 You are a good singer.|あなたはよい歌手です。|a:an,am,is|1人の人を表す名詞の前には a をつけます。good は singer のすぐ前に置きます。
+S2 I am a new teacher.|私は新しい先生です。|I:My,Me,You|「私は」は I です。my は「私の」、me は「私を」という意味です。
+S2 You are my friend.|あなたは私の友達です。|my:I,me,you|「私の」は my です。my があるときは a をつけません。
+S2 I am a soccer fan.|私はサッカーのファンです。|am:are,is,do|I のあとは am です。「サッカーのファン」は a soccer fan と言います。
+S2 I am very sleepy.|私はとても眠いです。|very:much,a,many|「とても」は very で、ようすを表すことばの前に置きます。
+S3 You are from Japan.|あなたは日本出身です。|You:Your,I,My|「あなたは」は You です。your は「あなたの」という意味です。
+S3 I am your English teacher.|私はあなたの英語の先生です。|your:you,I,me|「あなたの」は your です。you だけだと「あなたは」「あなたを」の意味になります。
+K1 I am happy.|短い形を使った文に|I'm happy.|Im happy.;I'am happy.;Iam happy.|私はうれしいです。|I am の a を省いて、その場所に「'」を入れます。
+K1 You are busy.|短い形を使った文に|You're busy.|Your busy.;You'are busy.;Youre busy.|あなたは忙しいです。|You are の a を省いて You're とします。Your は「あなたの」で、別の単語です。
+K2 I am a student.|「I」を「You」に変えた文に|You are a student.|You am a student.;You is a student.;Your are a student.|あなたは生徒です。|「だれが」が you に変わると、am も are に変わります。
+M1 I is a teacher.|I am a teacher.|I are a teacher.;I a teacher.;My am a teacher.|私は先生です。|I のあとの be動詞は am です。
+M2 I student.|I am a student.|I am student a.;I a student.;I student am.|私は生徒です。|英語では「です」にあたる am が必要です。1人の生徒なので a もつけます。
+M2 You are Japan.|You are from Japan.|You from Japan.;You are in from Japan.;You is from Japan.|あなたは日本出身です。|from がないと「あなたは日本です」という文になってしまいます。
+U1 Hello, I am Emi.|Hi, Emi. I'm Ken.|Hi, Ken. I'm Emi.;Goodbye, Emi.;You're Ken.|こんにちは、私はエミです。→ やあ、エミ。ぼくはケンです。|相手の名前をよんでから、自分の名前を言っています。
+U2 I'm from Kyoto.|Oh, I'm from Kyoto, too.|Oh, I'm Kyoto, too.;Oh, you're Ken.;Oh, I'm hungry.|私は京都出身です。→ わあ、私も京都出身です。|最後に too をつけると「私も」という意味になります。
+W student,teacher,singer,doctor,player,happy,busy,tired,hungry,sleepy
+
+# 5 This is / He is / She is
+@ 人や物をしょうかいする
+= This is 〜. / That is 〜.
+近くのものは this（これ）、遠くのものは that（あれ）です。どちらも be動詞は is を使います。
+> This is my desk.|これは私の机です。
+> That is a bird.|あれは鳥です。
+= He is 〜. / She is 〜.
+男の人をさして「彼は」は he、女の人をさして「彼女は」は she です。be動詞は is です。
+> He is my father.|彼は私の父です。
+> She is kind.|彼女は親切です。
+= 人をしょうかいするとき
+近くにいる人をしょうかいするときも This is 〜. を使えます。「こちらは〜です」という意味です。
+> This is Emi. She is my friend.|こちらはエミです。彼女は私の友達です。
+= たずねる文、打ち消す文
+is を前に出すと、たずねる文になります。is のあとに not を入れると、「〜ではありません」になります。
+> Is that a bird?|あれは鳥ですか。
+> He is not tall.|彼は背が高くありません。
+= 答えるときは it
+this や that で聞かれた「物」には、it（それは）を使って答えます。
+> Is this your bag? Yes, it is.|これはあなたのかばんですか。はい、そうです。
+S1 This is my notebook.|これは私のノートです。|is:am,are,do|this のあとの be動詞は is です。
+S1 That is a flower.|あれは花です。|That:He,She,I|遠くにある物をさすときは that を使います。
+S1 He is my brother.|彼は私の兄です。|He:She,I,You|男の人をさして「彼は」と言うときは he です。
+S1 She is a nurse.|彼女は看護師です。|She:He,I,You|女の人をさして「彼女は」と言うときは she です。
+S1 My sister is tall.|私の姉は背が高いです。|is:am,are,do|my sister は1人の人なので、be動詞は is です。my があっても am にはしません。
+S2 This is Ken.|こちらはケンです。|This:He,She,You|近くの人をしょうかいするときは This is 〜. と言います。
+S2 That is an old picture.|あれは古い絵です。|an:a,is,the a|old は母音の音で始まるので、a ではなく an を使います。
+S2 He is not my teacher.|彼は私の先生ではありません。|not:no,don't,isn't|「〜ではありません」は is のあとに not を置きます。
+S2 Is this your bag?|これはあなたのかばんですか。|Is:Are,Am,Do|たずねる文では is を this の前に出します。
+S2 Is she your classmate?|彼女はあなたの同級生ですか。|she:her,he,you|「彼女は」は she です。is を前に出すと、たずねる文になります。
+S3 That is not my desk.|あれは私の机ではありません。|is:am,are,do|that のあとは is です。not は is のすぐあとに置きます。
+S3 Is your mother a doctor?|あなたのお母さんは医者ですか。|Is:Are,Do,Am|your mother は1人の人なので is を使います。
+K1 This is your book.|疑問文に|Is this your book?|This is your book?;Are this your book?;Do this is your book?|これはあなたの本ですか。|is を文の最初に出して、終わりに「?」をつけます。
+K1 He is busy.|否定文に|He is not busy.|He not is busy.;He not busy.;He don't busy.|彼は忙しくありません。|is のあとに not を入れます。
+K2 She is a singer.|疑問文に|Is she a singer?|Does she a singer?;Are she a singer?;She a singer?|彼女は歌手ですか。|is を she の前に出します。
+M1 He are my friend.|He is my friend.|He am my friend.;He my friend.;His is my friend.|彼は私の友達です。|he のあとの be動詞は is です。
+M2 This is Emi. He is kind.|This is Emi. She is kind.|This is Emi. It is kind.;This is Emi. I is kind.;He is Emi. She is kind.|こちらはエミです。彼女は親切です。|女の人のことを言うときは she を使います。
+M2 This my cat.|This is my cat.|This is my a cat.;My this cat.;This am my cat.|これは私のネコです。|「です」にあたる is が必要です。my があるときは a をつけません。
+U1 Is this your pen?|Yes, it is.|Yes, this is.;Yes, I am.;No, it is.|これはあなたのペンですか。→ はい、そうです。|物のことを聞かれたら it を使って答えます。
+U1 Is he your father?|No, he isn't.|No, he is.;No, she isn't.;No, I'm not.|彼はあなたのお父さんですか。→ いいえ、ちがいます。|he で聞かれたので he で答えます。No のあとは isn't です。
+U2 Is Ms. Brown a teacher?|Yes, she is.|Yes, he is.;Yes, it is.;Yes, she does.|ブラウン先生は教師ですか。→ はい、そうです。|Ms. は女の人につけることばなので、she で答えます。
+W father,mother,brother,sister,desk,notebook,picture,flower,bird,nurse
+
+# 6 I'm not / Are you 〜?
+@ be動詞の打ち消す文・たずねる文と、答え方
+= 「〜ではありません」
+be動詞のすぐあとに not を置くと、「〜ではありません」という文になります。これを否定文（ひていぶん）といいます。
+> I am not busy.|私は忙しくありません。
+= 短くした形
+I am not は I'm not、You are not は You aren't と短くできます。am not を amn't とはしません。
+> I'm not hungry.|私はおなかがすいていません。
+> You aren't late.|あなたは遅れていません。
+= 「〜ですか」
+be動詞を文の最初に出すと、たずねる文になります。これを疑問文（ぎもんぶん）といいます。終わりには「?」をつけます。
+> Are you ready?|用意はできていますか。
+= 答え方
+Are you 〜? と聞かれたら、Yes, I am. か No, I'm not. で答えます。you（あなたは）で聞かれるので、I（私は）で答えるのです。
+> Are you tired? Yes, I am.|あなたは疲れていますか。はい、疲れています。
+> Are you tired? No, I'm not.|あなたは疲れていますか。いいえ、疲れていません。
+S1 I am not hungry.|私はおなかがすいていません。|not:no,don't,isn't|「〜ではありません」は am のあとに not を置きます。
+S1 Are you free today?|あなたは今日ひまですか。|Are:Am,Is,Do|「〜ですか」は be動詞を前に出します。you のときは Are です。
+S1 You are not late.|あなたは遅れていません。|are:am,is,do|you のあとは are です。not は are のあとに置きます。
+S1 Are you a student?|あなたは生徒ですか。|Are:Do,Is,Am|student は名詞なので、一般動詞の Do ではなく be動詞の Are を使います。
+S1 I am not a doctor.|私は医者ではありません。|am:are,is,do|I のあとは am です。not は am のすぐあとに置きます。
+S2 Are you from Japan?|あなたは日本出身ですか。|from:to,am,in|「〜出身」は from です。Are を文の最初に出してたずねます。
+S2 I am not ready.|私は用意ができていません。|am:do,is,are|ready は「用意ができた」というようすのことばなので、be動詞を使います。
+S2 Are you angry?|あなたは怒っていますか。|you:your,I,he|「あなたは」は you です。Are you のあとに、ようすのことばを続けます。
+S2 You are not my teacher.|あなたは私の先生ではありません。|not:no,don't,isn't|be動詞の文では are のあとに not を置きます。
+S2 I am not thirsty now.|私は今のどがかわいていません。|not:no,don't,aren't|now（今）は文の終わりに置けます。
+S3 Are you a tennis player?|あなたはテニスの選手ですか。|a:an,the a,do|1人の選手なので a が必要です。「テニスの選手」は a tennis player です。
+S3 I am not a good singer.|私はじょうずな歌手ではありません。|a:an,are,do|not のあとに a good singer と続けます。
+K1 I am cold.|否定文に|I am not cold.|I not am cold.;I don't cold.;I am no cold.|私は寒くありません。|am のあとに not を入れます。
+K1 You are happy.|疑問文に|Are you happy?|You are happy?;Do you happy?;Is you happy?|あなたはうれしいですか。|are を you の前に出して、終わりに「?」をつけます。
+K2 You are hot.|否定文に|You aren't hot.|You don't hot.;You isn't hot.;You amn't hot.|あなたは暑くありません。|are not を短くすると aren't になります。
+M1 Do you busy?|Are you busy?|Is you busy?;Do you are busy?;You do busy?|あなたは忙しいですか。|busy はようすのことばで、動詞ではありません。だから be動詞の Are を使います。
+M2 I don't tired.|I'm not tired.|I'm don't tired.;I not tired.;I'm no tired.|私は疲れていません。|tired はようすのことばなので、don't ではなく am not を使います。
+M2 Is you a teacher?|Are you a teacher?|Am you a teacher?;Do you a teacher?;Are your a teacher?|あなたは先生ですか。|you のときの be動詞は are です。
+U1 Are you Ken?|Yes, I am.|Yes, you are.;Yes, I do.;Yes, I'm not.|あなたはケンですか。→ はい、そうです。|Are you 〜? と聞かれたら、I を使って Yes, I am. と答えます。
+U1 Are you hungry?|No, I'm not.|No, you aren't.;No, I don't.;No, I am.|あなたはおなかがすいていますか。→ いいえ、すいていません。|be動詞で聞かれたら be動詞で答えます。don't は使いません。
+U2 Are you from Kyoto?|No, I'm not. I'm from Nara.|Yes, I am. I'm from Nara.;No, I don't. I'm from Nara.;No, you aren't. I'm Nara.|あなたは京都出身ですか。→ いいえ、ちがいます。奈良出身です。|No, I'm not. と答えてから、本当の出身地を言っています。
+W free,late,ready,cold,hot,thirsty,angry,here
+
+# 7 一般動詞
+@ I like 〜. / I play 〜. の文
+= 動きや気持ちを表すことば
+play（する）、like（好きである）のようなことばを、一般動詞（いっぱんどうし）といいます。be動詞の仲間以外の動詞のことです。
+> I like music.|私は音楽が好きです。
+> I play tennis.|私はテニスをします。
+= 英語のならべ方
+英語は「だれが → どうする → 何を」の順にならべます。日本語とちがい、「どうする」が「だれが」のすぐあとに来ます。
+> I drink milk.|私は牛乳を飲みます。
+> You speak English.|あなたは英語を話します。
+= play の使い方
+スポーツには play をそのまま使います。楽器のときは、play the piano のように the をつけます。
+> I play soccer.|私はサッカーをします。
+> I play the piano.|私はピアノをひきます。
+= もっとくわしく言う
+「毎日」「とても」のようなことばは、ふつう文の終わりに置きます。
+> I study English every day.|私は毎日英語を勉強します。
+> I like dogs very much.|私はイヌがとても好きです。
+S1 I like music.|私は音楽が好きです。|like:play,am,go|「好きである」は like です。am は使いません。
+S1 I play tennis every day.|私は毎日テニスをします。|play:like,am,have|「（スポーツを）する」は play です。
+S1 You speak English.|あなたは英語を話します。|speak:are,read,have|「話す」は speak です。「何を」は動詞のあとに来ます。
+S1 I drink milk every day.|私は毎日牛乳を飲みます。|drink:eat,am,have a|「飲む」は drink です。「だれが → どうする → 何を」の順にならべます。
+S1 I have a bike.|私は自転車を持っています。|have:am,do,go|「持っている」は have です。
+S1 You study math.|あなたは数学を勉強します。|study:are,watch,like|「勉強する」は study です。
+S2 I play the piano.|私はピアノをひきます。|the:a,an,to|「楽器をひく」と言うときは、楽器の前に the をつけます。
+S2 I watch TV every day.|私は毎日テレビを見ます。|watch:am,read,speak|「テレビを見る」は watch TV です。
+S2 I go to school every day.|私は毎日学校へ行きます。|to:in,the,at|「〜へ行く」は go to 〜 です。
+S2 You eat breakfast every day.|あなたは毎日朝食を食べます。|eat:drink,are,play|「食べる」は eat です。毎日という意味の every day は文の終わりに置けます。
+S2 I want a new bag.|私は新しいかばんがほしいです。|want:have,am,like|「ほしい」は want です。日本語は「〜が」でも、英語では動詞のあとに置きます。
+S3 I like baseball very much.|私は野球がとても好きです。|much:many,play,good|「〜がとても好き」は like 〜 very much と言います。
+S3 You play the guitar very well.|あなたはとてもじょうずにギターをひきます。|well:good,much,many|「じょうずに」は well です。good は「よい」という意味です。
+K1 I tennis play.|正しい順番に|I play tennis.|Tennis I play.;Play I tennis.;Play tennis I.|私はテニスをします。|「だれが → どうする → 何を」の順にならべます。
+K2 I like cats.|「とても好き」という文に|I like cats very much.|I very cats like.;I am like very cats.;I like very cats much.|私はネコがとても好きです。|very much は文の終わりに置きます。
+K2 I play soccer.|「毎日」をつけた文に|I play soccer every day.|I every play day soccer.;I play every day soccer.;I am play soccer every day.|私は毎日サッカーをします。|every day は文の終わりに置けます。
+M1 I am like dogs.|I like dogs.|I am dogs like.;I am liking dogs.;I dogs like.|私はイヌが好きです。|like は動詞なので、am といっしょには使いません。
+M2 I English speak.|I speak English.|I am speak English.;English I speak.;Speak I English.|私は英語を話します。|英語では、「どうする」が「だれが」のすぐあとに来ます。
+M2 I play piano the.|I play the piano.|I the play piano.;I the piano play.;I am play the piano.|私はピアノをひきます。|the は楽器の名前の前に置きます。
+U1 I like soccer.|Me, too. I play it every day.|Me, too. I play every day it.;Yes, you are.;I'm soccer, too.|私はサッカーが好きです。→ 私もです。毎日しています。|Me, too. は「私もです」という意味です。it は soccer をさしています。
+U2 I have a dog.|Oh, I like dogs very much.|Oh, I am dogs.;Oh, you're a dog.;Oh, I like very dogs.|私はイヌを飼っています。→ わあ、私はイヌがとても好きです。|have は動物を「飼っている」という意味でも使います。
+W like,play,have,study,speak,drink,read,watch,want,music,milk,breakfast,school,water
+
+# 8 don't / Do you 〜?
+@ 一般動詞の打ち消す文・たずねる文と、答え方
+= 「〜しません」
+一般動詞の文では、動詞の前に don't（ドウント）を置きます。don't は do not を短くした形です。
+> I don't drink coffee.|私はコーヒーを飲みません。
+= 「〜しますか」
+文の最初に Do を置いて、終わりに「?」をつけます。動詞の場所は変わりません。
+> Do you like sports?|あなたはスポーツが好きですか。
+= 答え方
+Do you 〜? と聞かれたら、Yes, I do. か No, I don't. で答えます。
+> Do you play tennis? Yes, I do.|あなたはテニスをしますか。はい、します。
+> Do you play tennis? No, I don't.|あなたはテニスをしますか。いいえ、しません。
+= What で「何を」と聞く
+「何を」と聞くときは、What を文の最初に置いて、そのあとに do you 〜? を続けます。
+> What do you want?|あなたは何がほしいですか。
+S1 I don't drink coffee.|私はコーヒーを飲みません。|don't:am not,not,isn't|一般動詞の「〜しません」は、動詞の前に don't を置きます。
+S1 Do you like sports?|あなたはスポーツが好きですか。|Do:Are,Is,Am|like は一般動詞なので、文の最初に Do を置きます。
+S1 I don't have a phone.|私は電話を持っていません。|don't:not,am not,aren't|have の前に don't を置きます。
+S1 Do you use a dictionary?|あなたは辞書を使いますか。|use:are,am,do|Do you のあとには動詞が来ます。「使う」は use です。
+S1 I don't like math.|私は数学が好きではありません。|like:am,likes,are|don't のあとは動詞の元の形です。
+S2 Do you study English every day?|あなたは毎日英語を勉強しますか。|Do:Are,Is,What|study は一般動詞なので Do でたずねます。
+S2 You don't need a computer.|あなたにはコンピューターは必要ありません。|don't:aren't,not,isn't|need（必要とする）は一般動詞なので don't を使います。
+S2 I don't eat bread.|私はパンを食べません。|eat:am,drink,am eat|don't のあとに動詞の元の形を置きます。
+S2 Do you read comics?|あなたは漫画を読みますか。|read:are,are read,speak|「読む」は read です。Are ではなく Do でたずねます。
+S2 What do you want?|あなたは何がほしいですか。|do:are,is,am|What のあとは、do you 〜 とたずねる文の順番になります。
+S3 What do you eat for breakfast?|あなたは朝食に何を食べますか。|What:Do,Who,Are|「何を」は What で、文の最初に置きます。
+S3 I don't practice the piano every day.|私は毎日はピアノを練習しません。|practice:am,am practice,like|「練習する」は practice です。don't のあとに置きます。
+K1 I play baseball.|否定文に|I don't play baseball.|I not play baseball.;I'm not play baseball.;I play don't baseball.|私は野球をしません。|動詞 play の前に don't を置きます。
+K1 You like tea.|疑問文に|Do you like tea?|Are you like tea?;You do like tea?;Like you tea?|あなたはお茶が好きですか。|文の最初に Do を置きます。like の場所は変わりません。
+K2 You have a camera.|疑問文に|Do you have a camera?|Are you have a camera?;Have a camera you?;Do have you a camera?|あなたはカメラを持っていますか。|Do＋you＋動詞の順にします。
+M1 Are you play soccer?|Do you play soccer?|Are you do soccer?;Do you are play soccer?;You are play soccer?|あなたはサッカーをしますか。|play は一般動詞なので、Are ではなく Do を使います。
+M2 I'm not like milk.|I don't like milk.|I not like milk.;I'm don't like milk.;I like not milk.|私は牛乳が好きではありません。|like は一般動詞なので、am not ではなく don't を使います。
+M2 What you do like?|What do you like?|What are you like?;Do what you like?;You like do what?|あなたは何が好きですか。|What のあとは do you 〜 の順番です。
+U1 Do you like dogs?|Yes, I do.|Yes, I am.;Yes, you do.;Yes, I like.|あなたはイヌが好きですか。→ はい、好きです。|Do you 〜? と聞かれたら、do を使って答えます。
+U1 Do you play the guitar?|No, I don't.|No, I'm not.;No, you don't.;No, I do.|あなたはギターをひきますか。→ いいえ、ひきません。|No のあとは don't です。I'm not は使いません。
+U2 What do you have in your bag?|I have a book.|Yes, I do.;I'm a book.;No, I don't.|あなたはかばんの中に何を持っていますか。→ 本を持っています。|What で聞かれたら、Yes や No ではなく「もの」を答えます。
+W use,need,come,practice,coffee,rice,bread,dictionary,computer,phone,homework,sport
+
+# 9 be動詞と一般動詞の使い分け
+@ I am play のようなまちがいをなくす
+= まず、動詞をさがす
+like、play、have のような「動きや気持ち」の動詞がある文には、am・are・is を入れません。
+> I play tennis.|私はテニスをします。
+= 動詞がなければ be動詞
+student（生徒）や busy（忙しい）は動詞ではありません。こういう文には、am・are・is が必要です。
+> I am a student.|私は生徒です。
+> I am busy.|私は忙しいです。
+= 「〜は」を am と覚えない
+「私は」は I だけです。am は「〜は」ではなく、「＝（イコール）」のはたらきをします。
+> I like cats.|私はネコが好きです。
+> I am Ken.|私はケンです。
+= 打ち消す文
+be動詞の文には not、一般動詞の文には don't を使います。
+> I'm not tired.|私は疲れていません。
+> I don't like tea.|私はお茶が好きではありません。
+= たずねる文と答え方
+Are you 〜? には am で、Do you 〜? には do で答えます。聞かれた形に合わせましょう。
+> Are you busy? Yes, I am.|あなたは忙しいですか。はい、忙しいです。
+> Do you like tea? Yes, I do.|あなたはお茶が好きですか。はい、好きです。
+S1 I am a tennis player.|私はテニスの選手です。|am:play,do,are|「私＝選手」なので be動詞の am を使います。
+S1 I like animals.|私は動物が好きです。|like:am,am like,are|like が動詞なので、am はいりません。
+S1 Are you happy?|あなたはうれしいですか。|Are:Do,Is,Am|happy は動詞ではないので、be動詞の Are でたずねます。
+S1 Do you play baseball?|あなたは野球をしますか。|Do:Are,Is,Am|play という動詞があるので、Do でたずねます。
+S1 I am not a teacher.|私は先生ではありません。|am not:don't,not,am don't|teacher は動詞ではないので、be動詞の am not を使います。
+S1 I don't eat eggs.|私は卵を食べません。|don't:am not,not,isn't|eat という動詞があるので don't を使います。
+S1 We are friends.|私たちは友達です。|are:am,do,like|「私たち＝友達」なので be動詞です。we のときは are を使います。
+S2 We play soccer after school.|私たちは放課後にサッカーをします。|play:are play,are,am|play が動詞なので、are はいりません。
+S2 You are a good student.|あなたはよい生徒です。|are:do,have,am|「あなた＝よい生徒」なので be動詞を使います。
+S2 Do you have a cat?|あなたはネコを飼っていますか。|have:are,are have,am|have が動詞なので、Do you have 〜? とたずねます。
+S2 Are you in the tennis club?|あなたはテニス部に入っていますか。|Are:Do,Is,Have|「〜部に入っている」は be in the 〜 club と言います。動詞がないので Are です。
+S2 I don't know that song.|私はその歌を知りません。|don't know:am not know,not know,don't am|know（知っている）が動詞なので don't を使います。
+S3 I am busy, but I like my school.|私は忙しいですが、学校が好きです。|am:do,like,are|前半は「ようす」なので am、後半は動詞 like を使っています。|noord
+S3 We are not on the team.|私たちはそのチームに入っていません。|are:do,play,am|動詞がないので be動詞を使います。we のときは are です。
+S3 We don't speak English at home.|私たちは家では英語を話しません。|speak:are speak,are,am|speak が動詞なので、are はいりません。
+K1 I am a singer.|否定文に|I am not a singer.|I don't a singer.;I don't am a singer.;I not a singer.|私は歌手ではありません。|be動詞の文は、am のあとに not を入れます。
+K1 I like coffee.|否定文に|I don't like coffee.|I am not like coffee.;I like not coffee.;I'm don't like coffee.|私はコーヒーが好きではありません。|一般動詞の文は、動詞の前に don't を置きます。
+K2 You are tired.|疑問文に|Are you tired?|Do you tired?;Do you are tired?;Are you do tired?|あなたは疲れていますか。|be動詞の文は、are を前に出します。
+K2 You know Ken.|疑問文に|Do you know Ken?|Are you know Ken?;Know you Ken?;Do you are know Ken?|あなたはケンを知っていますか。|一般動詞の文は、Do を文の最初に置きます。
+M1 I am play tennis.|I play tennis.|I am tennis.;I am tennis play.;I do am tennis.|私はテニスをします。|1つの文に、am と play をいっしょに入れることはできません。
+M1 I am have a dog.|I have a dog.|I am a dog.;I have am a dog.;I a dog have.|私はイヌを飼っています。|have が動詞なので am はいりません。I am a dog. だと「私はイヌです」になります。
+M1 Are you like music?|Do you like music?|Do you are like music?;Are you do like music?;Is you like music?|あなたは音楽が好きですか。|like があるので、Are ではなく Do を使います。
+M1 I busy.|I am busy.|I do busy.;I busy am.;I have busy.|私は忙しいです。|busy は動詞ではないので、be動詞の am が必要です。
+M2 I'm not know Emi.|I don't know Emi.|I'm don't know Emi.;I not know Emi.;I know not am Emi.|私はエミを知りません。|know は一般動詞なので don't を使います。
+M2 Do you a student?|Are you a student?|Do you are a student?;Are you do a student?;Have you a student?|あなたは生徒ですか。|student は動詞ではないので、Are you 〜? とたずねます。
+M2 We are study English.|We study English.|We English study.;We are English.;We do are English.|私たちは英語を勉強します。|study が動詞なので are はいりません。
+U1 Are you a baseball fan?|Yes, I am.|Yes, I do.;Yes, you are.;Yes, I like.|あなたは野球のファンですか。→ はい、そうです。|Are で聞かれたら am で答えます。
+U1 Do you know this song?|Yes, I do.|Yes, I am.;Yes, it is.;Yes, you do.|あなたはこの歌を知っていますか。→ はい、知っています。|Do で聞かれたら do で答えます。
+U2 Do you have a pen?|No, I don't.|No, I'm not.;No, it isn't.;No, you don't.|あなたはペンを持っていますか。→ いいえ、持っていません。|Do で聞かれたら don't で答えます。
+U2 Are you free now?|No, I'm not. I'm busy.|No, I don't. I'm busy.;No, I'm not. I busy.;Yes, I am. I'm busy.|あなたは今ひまですか。→ いいえ。忙しいです。|Are で聞かれているので I'm not で答えます。busy の文にも am が必要です。
+W team,club,member,animal,egg,song,friend,know
+
+# 10 名詞の複数形、a と an
+@ 2つ以上のときの形と、数えられないもの
+= 1つなら a
+数えられるものが1つのときは、前に a をつけます。apple のように「アイウエオ」に近い音で始まる単語の前では an にします。
+> I have a pencil.|私はえんぴつを1本持っています。
+> I eat an apple every day.|私は毎日リンゴを1こ食べます。
+= 2つ以上なら s
+2つ以上のときは、単語の終わりに s をつけます。この形を複数形（ふくすうけい）といいます。
+> I have two dogs.|私はイヌを2ひき飼っています。
+= es をつける、y を i に変える
+box や class には es をつけます。city のように「子音の文字＋y」で終わるときは、y を i に変えて es をつけます。
+> three boxes|3つの箱
+> two cities|2つの都市
+= 形が変わる単語
+child → children のように、特別な形になる単語があります。そのまま覚えましょう。
+> two children|2人の子ども
+> five people|5人の人々
+= 数えられないもの
+water（水）、milk（牛乳）、money（お金）などは、ふつう1つ、2つと数えません。a も s もつけません。
+> I want some water.|私は水が少しほしいです。
+S1 I have two dogs.|私はイヌを2ひき飼っています。|dogs:dog,a dog,doges|2ひきなので、dog に s をつけます。
+S1 I want an apple.|私はリンゴが1こほしいです。|an:a,two,some|apple は「ア」に近い音で始まるので、a ではなく an をつけます。
+S1 I have a pencil.|私はえんぴつを1本持っています。|a:an,two,some|1本なので a をつけます。pencil は子音で始まるので an ではありません。
+S1 We have three boxes.|私たちは箱を3つ持っています。|boxes:box,boxs,a box|x で終わる単語には es をつけます。
+S1 I need an umbrella.|私はかさが1本必要です。|an:a,two,many|umbrella は「ア」に近い音で始まるので an をつけます。
+S2 I know two children.|私は子どもを2人知っています。|children:child,childs,childrens|child の複数形は children です。s はつけません。
+S2 I drink water every day.|私は毎日水を飲みます。|water:waters,a water,an water|water は数えられないので、a も s もつけません。
+S2 I have some oranges.|私はオレンジをいくつか持っています。|oranges:orange,an orange,orangees|some（いくつかの）のあとは、数えられるものなら複数形にします。
+S2 We study in two classes.|私たちは2つのクラスで勉強します。|classes:class,classs,a class|ss で終わる単語には es をつけます。
+S2 I know many people here.|私はここでたくさんの人々を知っています。|people:peoples,person,a people|people は「人々」という意味で、このままで複数を表します。
+S3 I like big cities.|私は大きい都市が好きです。|cities:citys,city,cityes|city は y を i に変えて es をつけます。
+S3 I don't have any money.|私はお金を少しも持っていません。|money:moneys,a money,an money|money は数えられないので s はつけません。not 〜 any で「少しも〜ない」です。
+K1 I have a book.|「a」を「three」に変えた文に|I have three books.|I have three book.;I have a three books.;I have three bookes.|私は本を3さつ持っています。|2つ以上のときは名詞に s をつけます。a はいりません。
+K1 I want a banana.|「a」を「some」に変えた文に|I want some bananas.|I want some banana.;I want a some banana.;I want some a bananas.|私はバナナがいくつかほしいです。|some のあとは複数形にします。a といっしょには使いません。
+K2 I know a woman.|「a」を「two」に変えた文に|I know two women.|I know two womans.;I know two woman.;I know two womens.|私は女の人を2人知っています。|woman の複数形は women です。s はつけません。
+M1 I have two cat.|I have two cats.|I have two a cat.;I have two cates.;I have a two cats.|私はネコを2ひき飼っています。|2ひきなので、cat に s をつけます。
+M1 I have a eraser.|I have an eraser.|I have an erasers.;I have two eraser.;I have a erasers.|私は消しゴムを1こ持っています。|eraser は「イ」の音で始まるので an をつけます。
+M2 I drink two milks every day.|I drink milk every day.|I drink a milk every day.;I drink an milk every day.;I drink milkes every day.|私は毎日牛乳を飲みます。|milk は、ふつう数えられないものとして使います。a も s もつけません。
+U1 Do you have any pets?|Yes, I do. I have two cats.|Yes, I do. I have two cat.;Yes, I am. I have two cats.;No, I don't. I have two cats.|あなたはペットを飼っていますか。→ はい。ネコを2ひき飼っています。|Do で聞かれたら do で答えます。2ひきなので cats です。
+U1 Do you want some water?|Yes, please.|Yes, I am.;Yes, it is.;No, please.|水がほしいですか。→ はい、お願いします。|すすめられて「お願いします」と言うときは Yes, please. です。
+U2 Do you have any brothers?|No, I don't. I have a sister.|No, I'm not. I have a sister.;No, I don't. I have an sister.;Yes, I do. I'm a sister.|あなたには兄弟がいますか。→ いいえ。姉がいます。|Do で聞かれたら don't で答えます。sister は子音で始まるので a です。
+W apple,orange,banana,child,people,class,city,country,umbrella,pencil,eraser,money

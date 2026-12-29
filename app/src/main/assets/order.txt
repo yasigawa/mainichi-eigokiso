@@ -1,0 +1,22 @@
+# 単元の順番。上から順にすすめる。「単元の番号=教科書のめやす」。行を入れ替えるだけで順番が変わる
+# NEW CROWN 1（令和7年度版）の Lesson は、塾などが公開している単元表をもとにしためやす
+1=Starter
+2=Starter
+3=Starter
+4=Lesson 1
+7=Lesson 1
+6=Lesson 1
+8=Lesson 1
+9=Lesson 1
+11=Lesson 2
+5=Lesson 3
+13=Lesson 3
+14=Lesson 3
+10=
+12=
+17=
+15=Lesson 5
+16=Lesson 5
+18=Lesson 6
+19=Lesson 4・7
+20=Lesson 8

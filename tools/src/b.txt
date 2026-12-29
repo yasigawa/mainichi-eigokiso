@@ -1,0 +1,427 @@
+# 11 can
+@ できること、たのみごと
+= can は「〜できる」
+動詞の前に can を置くと、「〜できます」という意味になります。can のあとの動詞は、いつも元の形です。
+> I can swim.|私は泳げます。
+> He can run fast.|彼は速く走れます。
+= 「〜できません」
+can のあとに not をつけて cannot とします。短くした形は can't です。
+> I can't ride a bike.|私は自転車に乗れません。
+= 「〜できますか」
+can を文の最初に出します。答えるときも can を使います。
+> Can you cook? Yes, I can.|あなたは料理ができますか。はい、できます。
+= たのみごと
+Can you 〜? は「〜してくれますか」、Can I 〜? は「〜してもいいですか」という意味でも使います。
+> Can you help me?|私を手伝ってくれますか。
+> Can I use your pen?|あなたのペンを使ってもいいですか。
+S1 I can swim fast.|私は速く泳げます。|can:am,do,have|「〜できる」は動詞の前に can を置きます。
+S1 I can play the violin.|私はバイオリンをひけます。|play:playing,am play,plays|can のあとの動詞は元の形です。
+S1 You can sing well.|あなたはじょうずに歌えます。|can:are,do,have|can は動詞 sing の前に置きます。well は「じょうずに」です。
+S1 I can't ride a bike.|私は自転車に乗れません。|can't:am not,not,don't can|「〜できない」は can't です。
+S1 Can you cook curry?|あなたはカレーを作れますか。|Can:Are,Is,Have|「〜できますか」は can を文の最初に出します。
+S2 He can run very fast.|彼はとても速く走れます。|run:runs,running,is run|he のときも、can のあとの動詞に s はつけません。
+S2 She can't write Japanese.|彼女は日本語を書けません。|write:writes,writing,is write|can't のあとの動詞も元の形です。
+S2 Can your sister dance?|あなたのお姉さんはおどれますか。|dance:dances,dancing,is dance|can を使った疑問文では、動詞は元の形のままです。
+S2 Can you open the door?|ドアを開けてくれますか。|you:your,I,he|Can you 〜? は、人に何かをたのむときにも使います。
+S2 Can I use your pencil?|あなたのえんぴつを使ってもいいですか。|I:my,you,me|Can I 〜? で「〜してもいいですか」という意味になります。
+S3 We can see many birds here.|ここではたくさんの鳥が見えます。|see:are see,seeing,sees|can のあとは動詞の元の形です。here は文の終わりに置けます。
+S3 What can you make?|あなたは何を作れますか。|can:are,is,have|「何を」の What を最初に置き、そのあとを can you 〜 の順にします。
+K1 I play tennis.|「〜できます」という文に|I can play tennis.|I am can play tennis.;I play can tennis.;I can tennis play.|私はテニスができます。|動詞 play の前に can を置きます。
+K1 You can swim.|疑問文に|Can you swim?|Do you can swim?;Are you can swim?;Can swim you?|あなたは泳げますか。|can を文の最初に出します。Do は使いません。
+K2 He can speak English.|否定文に|He can't speak English.|He doesn't can speak English.;He can't speaks English.;He isn't can speak English.|彼は英語を話せません。|can を can't にします。そのあとの動詞は元の形です。
+M1 She can plays the piano.|She can play the piano.|She cans play the piano.;She is can play the piano.;She can playing the piano.|彼女はピアノをひけます。|can のあとの動詞には s をつけません。
+M1 I can fast run.|I can run fast.|I run can fast.;I fast can run.;I am can run fast.|私は速く走れます。|can のすぐあとに動詞が来ます。fast は動詞のあとに置きます。
+M2 Do you can jump high?|Can you jump high?|Are you can jump high?;Can you jumps high?;Can jump you high?|あなたは高くとべますか。|can の疑問文では Do を使わず、can を前に出します。
+U1 Can you ski?|No, I can't.|No, I don't.;No, I'm not.;No, you can't.|あなたはスキーができますか。→ いいえ、できません。|Can で聞かれたら can や can't で答えます。
+U1 Can Ken swim?|Yes, he can.|Yes, he does.;Yes, he is.;Yes, she can.|ケンは泳げますか。→ はい、泳げます。|Can で聞かれているので can で答えます。Ken は he に変えます。
+U2 Can you help me?|Sure.|Yes, you can't.;Yes, I am.;No, it isn't.|私を手伝ってくれますか。→ いいですよ。|Sure. は「いいですよ」という返事です。
+W swim,run,sing,dance,cook,ride,write,draw,jump,help,open,close,window
+
+# 12 命令文
+@ 〜しなさい、〜しないで、〜しましょう
+= 動詞で始める
+相手に「〜しなさい」「〜して」と言うときは、you を言わずに動詞の元の形で始めます。
+> Open the window.|窓を開けなさい。
+= ていねいに言う
+please をつけると、少しやわらかい言い方になります。最初にも最後にも置けます。
+> Please sit down.|どうぞすわってください。
+> Help me, please.|私を手伝ってください。
+= 「〜しないで」
+動詞の前に Don't を置きます。
+> Don't run here.|ここで走ってはいけません。
+= 「〜しましょう」
+Let's のあとに動詞の元の形を置きます。
+> Let's play soccer.|サッカーをしましょう。
+= ようすのことばのとき
+quiet（静かな）のような動詞ではないことばのときは、Be で始めます。
+> Be quiet.|静かにしなさい。
+> Don't be late.|遅れてはいけません。
+S1 Open your book.|本を開きなさい。|Open:Opens,You opening,Are open|「〜しなさい」は動詞の元の形で文を始めます。
+S1 Wash your hands.|手を洗いなさい。|Wash:Washes,Are wash,Washing you|動詞の元の形で文を始めます。
+S1 Don't run here.|ここで走ってはいけません。|Don't:Not,Aren't,No|「〜してはいけません」は動詞の前に Don't を置きます。
+S1 Let's play tennis.|テニスをしましょう。|Let's:Don't,Please,You|「〜しましょう」は Let's で始めます。
+S1 Please sit down.|どうぞすわってください。|sit:sits,sitting,are sit|please のあとも動詞の元の形です。
+S2 Don't open that box.|あの箱を開けてはいけません。|open:opens,opening,are open|Don't のあとは動詞の元の形です。
+S2 Let's go to the park.|公園へ行きましょう。|go:goes,going,to go|Let's のあとは動詞の元の形です。
+S2 Look at this picture.|この絵を見なさい。|at:to,in,on|「〜を見る」は look at 〜 です。
+S2 Be quiet in the classroom.|教室では静かにしなさい。|Be:Do,Are,Is|quiet は動詞ではないので、be動詞の元の形 Be で始めます。
+S2 Don't be late.|遅れてはいけません。|be:are,is,do|late は動詞ではないので、Don't のあとに be が必要です。
+S3 Let's sing this song together.|いっしょにこの歌を歌いましょう。|sing:sings,singing,are sing|Let's のあとは動詞の元の形です。together は「いっしょに」です。
+S3 Listen to your teacher.|先生の話を聞きなさい。|to:at,in,on|「〜を聞く」は listen to 〜 です。
+K1 You close the door.|「〜しなさい」という文に|Close the door.|You close door.;Closes the door.;Are close the door.|ドアを閉めなさい。|You をとって、動詞の元の形で始めます。
+K1 Stand up.|「〜してはいけません」という文に|Don't stand up.|Not stand up.;Stand not up.;Aren't stand up.|立ってはいけません。|動詞の前に Don't を置きます。
+K2 We study English.|「〜しましょう」という文に|Let's study English.|Let's we study English.;Let's studying English.;Let's are study English.|英語を勉強しましょう。|We をとって、Let's＋動詞の元の形にします。
+M1 Not swim here.|Don't swim here.|No swim here.;Aren't swim here.;Don't swims here.|ここで泳いではいけません。|「〜してはいけません」は Don't＋動詞の元の形です。
+M2 Careful.|Be careful.|Do careful.;Are careful.;Is careful.|気をつけなさい。|careful は動詞ではないので、文にするときは Be をつけます。
+M2 Let's to eat lunch.|Let's eat lunch.|Let's eating lunch.;Let's eats lunch.;Let's lunch eat.|昼食を食べましょう。|Let's のすぐあとに動詞の元の形を置きます。to はいりません。
+U1 Let's play soccer.|Yes, let's.|Yes, I am.;Yes, it is.;Yes, you do.|サッカーをしましょう。→ はい、しましょう。|Let's 〜. にさんせいするときは Yes, let's. と言えます。
+U1 Don't run here.|I'm sorry.|Yes, let's.;You're welcome.;Yes, please.|ここで走ってはいけません。→ ごめんなさい。|注意されたので、あやまっています。
+U2 Please help me.|All right.|No, it isn't.;Thank you.;Yes, I am.|私を手伝ってください。→ いいですよ。|All right. は「わかりました」「いいですよ」という返事です。
+W stand,listen,look,wash,stop,start,hand,room,game,quiet,careful,together
+
+# 13 疑問詞
+@ what、who、where、when、how などでたずねる
+= たずねることばは文の最初
+what（何）、who（だれ）、where（どこ）、when（いつ）などを疑問詞（ぎもんし）といいます。いつも文の最初に置きます。
+> What is this?|これは何ですか。
+> Who is he?|彼はだれですか。
+= そのあとは、たずねる文の順番
+be動詞の文なら is や are、一般動詞の文なら do を、「だれが」の前に置きます。
+> Where is my bag?|私のかばんはどこですか。
+> Where do you live?|あなたはどこに住んでいますか。
+= Yes / No では答えない
+聞かれたことを、具体的に答えます。
+> Where do you live? I live in Kyoto.|あなたはどこに住んでいますか。京都に住んでいます。
+= whose と which
+whose は「だれの」、which は「どちら、どちらの」です。すぐあとに名詞を置くことができます。
+> Whose pen is this?|これはだれのペンですか。
+> Which bike is yours?|どちらの自転車があなたのものですか。
+= how のなかま
+how は「どう」「どのように」です。how many のあとには名詞の複数形、how old で年れいをたずねます。
+> How many dogs do you have?|あなたはイヌを何びき飼っていますか。
+> How old are you?|あなたは何歳ですか。
+S1 What is this?|これは何ですか。|What:Who,Where,When|「何」は what です。
+S1 Who is that boy?|あの男の子はだれですか。|Who:What,Where,Whose|「だれ」は who です。人についてたずねます。
+S1 Where is my key?|私のかぎはどこですか。|Where:When,What,Who|「どこ」は where です。
+S1 When is your birthday?|あなたの誕生日はいつですか。|When:Where,What,Who|「いつ」は when です。where とまちがえやすいので気をつけましょう。
+S1 How are you?|元気ですか。|How:What,Who,Where|How are you? は、相手の調子をたずねるあいさつです。
+S2 Where do you live?|あなたはどこに住んでいますか。|do:are,is,am|live は一般動詞なので、where のあとに do を置きます。
+S2 Whose bag is this?|これはだれのかばんですか。|Whose:Who,What,Where|「だれの」は whose です。すぐあとに名詞を置きます。
+S2 How many pens do you have?|あなたはペンを何本持っていますか。|pens:pen,a pen,penes|how many のあとの名詞は、いつも複数形です。
+S2 What time is it?|何時ですか。|time:clock,day,color|「何時」は what time です。
+S2 How old is your brother?|あなたの弟は何歳ですか。|old:many,much,time|「何歳」は how old でたずねます。
+S2 Which bike is yours?|どちらの自転車があなたのものですか。|Which:Who,When,How|いくつかの中から「どちらの」と聞くときは which です。
+S3 When do you study?|あなたはいつ勉強しますか。|When:Who,Where,What|「いつ」は when です。そのあとは do you 〜 の順番です。
+S3 What color do you like?|あなたは何色が好きですか。|color:time,old,season|「何色」は what color とひとまとまりにして、文の最初に置きます。
+K1 This is a map.|「何ですか」とたずねる文に|What is this?|What this is?;Is this what?;What are this?|これは何ですか。|What を最初に置き、そのあとを is this の順にします。
+K2 You live in Nara.|「どこに」とたずねる文に|Where do you live?|Where you live?;Where are you live?;Do you live where?|あなたはどこに住んでいますか。|Where を最初に置き、そのあとを do you live の順にします。
+K2 That is Ken's bike.|「だれの」とたずねる文に|Whose bike is that?|Who bike is that?;Whose is bike that?;Who's that bike?|あれはだれの自転車ですか。|Whose bike（だれの自転車）をひとまとまりにして最初に置きます。
+M1 What you want?|What do you want?|What are you want?;Do what you want?;What want you?|あなたは何がほしいですか。|want は一般動詞なので、What のあとに do が必要です。
+M1 How many cat do you have?|How many cats do you have?|How many do you have cats?;How much cat do you have?;How many a cat do you have?|あなたはネコを何びき飼っていますか。|how many のあとの名詞は複数形にします。
+M2 Where are you go?|Where do you go?|Where you go?;Where go you?;Do where you go?|あなたはどこへ行きますか。|go は一般動詞なので、are ではなく do を使います。
+U1 Who is she?|She is my aunt.|Yes, she is.;She is in the park.;It's my aunt's.|彼女はだれですか。→ 彼女は私のおばです。|who と聞かれたら「だれか」を答えます。Yes や No では答えません。
+U1 Where is my bag?|It's under the desk.|It's my bag.;Yes, it is.;It's Sunday.|私のかばんはどこですか。→ 机の下です。|where と聞かれたら場所を答えます。
+U1 When is the party?|It's on Friday.|It's in the park.;It's Ken.;Yes, it is.|パーティーはいつですか。→ 金曜日です。|when と聞かれたら時を答えます。
+U2 Whose book is this?|It's mine.|It's me.;It's a book.;I'm Ken.|これはだれの本ですか。→ 私のものです。|whose と聞かれたら持ち主を答えます。mine は「私のもの」です。
+U2 How do you come to school?|By bus.|At eight.;With Ken.;Yes, I do.|あなたはどうやって学校へ来ますか。→ バスで来ます。|how で方法を聞かれたので、by 〜（〜で）と乗り物を答えます。
+W what,who,where,when,which,whose,birthday,food,color,season,summer,winter,station,hospital,favorite
+
+# 14 代名詞
+@ I・my・me・mine などの使い分け
+= 名前のかわりに使うことば
+he や she、it のように、名前のかわりに使うことばを代名詞（だいめいし）といいます。同じ名前をくり返さずにすみます。
+> This is Ken. He is kind.|こちらはケンです。彼は親切です。
+= 「〜は」と「〜の」
+「私は」は I、「私の」は my です。「〜の」の形は、すぐあとに名詞を置きます。
+> I like my school.|私は私の学校が好きです。
+> His house is big.|彼の家は大きいです。
+= 「〜を」「〜に」
+動詞のあとでは me、him、her、us、them などの形を使います。with や to などのあとも同じです。
+> I know him.|私は彼を知っています。
+> Play with us.|私たちと遊んで。
+= 「〜のもの」
+「私のもの」は mine 1語で表します。あとに名詞は置きません。
+> This pen is mine.|このペンは私のものです。
+> That car is hers.|あの車は彼女のものです。
+= they は人にも物にも
+they は「彼らは」「彼女たちは」「それらは」のどれにも使えます。be動詞は are です。
+> They are my friends.|彼らは私の友達です。
+S1 I know him.|私は彼を知っています。|him:he,his,she|動詞のあとの「彼を」は him です。
+S1 This is her umbrella.|これは彼女のかさです。|her:she,hers,he|「彼女の」は her で、すぐあとに名詞を置きます。
+S1 They are my friends.|彼らは私の友達です。|They:Them,Their,He|「彼らは」は they です。be動詞は are を使います。
+S1 This pen is mine.|このペンは私のものです。|mine:my,me,I|「私のもの」は mine です。あとに名詞は置きません。
+S1 His name is Tom.|彼の名前はトムです。|His:He,Him,Her|「彼の」は his です。
+S2 We love our grandmother.|私たちは祖母が大好きです。|our:we,us,ours|「私たちの」は our です。日本語では省くことがあっても、英語では入れます。
+S2 Can you help us?|私たちを手伝ってくれますか。|us:we,our,ours|動詞 help のあとなので、「私たちを」の us を使います。
+S2 I like them very much.|私は彼らがとても好きです。|them:they,their,theirs|日本語は「彼らが」でも、動詞のあとなので them を使います。
+S2 Is this book yours?|この本はあなたのものですか。|yours:your,you,my|「あなたのもの」は yours です。
+S2 Their house is big.|彼らの家は大きいです。|Their:They,Them,Theirs|すぐあとに house があるので、「彼らの」の their を使います。
+S3 I visit her every week.|私は毎週彼女を訪ねます。|her:she,hers,his|動詞 visit のあとなので、「彼女を」の her を使います。
+S3 I have a dog. Its name is Shiro.|私はイヌを飼っています。その名前はシロです。|Its:It,It's,He|「それの」は its です。it's は it is を短くした形です。|noord
+K1 This is my car.|「〜のもの」を使った文に|This car is mine.|This car is my.;This car is me.;This mine is car.|この車は私のものです。|my car（私の車）を mine（私のもの）1語で表します。
+K1 I like Emi.|「Emi」を代名詞に変えた文に|I like her.|I like she.;I like hers.;I like him.|私は彼女が好きです。|Emi は女の人で、動詞のあとにあるので her にします。
+K2 Ken and Tom are kind.|「Ken and Tom」を代名詞に変えた文に|They are kind.|Them are kind.;He are kind.;Their are kind.|彼らは親切です。|2人のことで「〜は」にあたるので they にします。
+M1 I love he.|I love him.|I love his.;Me love he.;My love him.|私は彼が大好きです。|動詞のあとは「〜を」の形の him です。
+M1 This is she bag.|This is her bag.|This is hers bag.;This is a her bag.;This she is bag.|これは彼女のかばんです。|「彼女の」は her です。hers は「彼女のもの」という意味です。
+M2 That bike is my.|That bike is mine.|That bike is me.;That mine is bike.;That bike is I.|あの自転車は私のものです。|あとに名詞がないので mine を使います。
+U1 Do you know Mr. Brown?|Yes, I know him.|Yes, I know her.;Yes, I know he.;Yes, I know his.|あなたはブラウンさんを知っていますか。→ はい、彼を知っています。|Mr. は男の人につけることばなので him で受けます。
+U1 Is this your pencil?|No, it isn't mine.|No, it isn't my.;No, it isn't me.;No, I'm not mine.|これはあなたのえんぴつですか。→ いいえ、私のものではありません。|「私のもの」は mine です。
+U2 Whose notebook is this?|It's hers.|It's her.;It's she.;She's hers.|これはだれのノートですか。→ 彼女のものです。|「彼女のもの」は hers です。her だけだと「彼女の」になります。
+W mine,yours,their,them,they,our,aunt,uncle,house,car,love,visit
+
+# 15 三人称単数の s
+@ He plays 〜. の s
+= 「私」と「あなた」以外の1人
+I と you 以外の、1人の人や1つの物が「だれが・何が」になるとき、三人称単数（さんにんしょうたんすう）といいます。he、she、it、Ken、my dog などです。
+> He plays tennis.|彼はテニスをします。
+> Emi likes music.|エミは音楽が好きです。
+= 動詞の終わりに s
+三人称単数が「だれが」のとき、一般動詞の終わりに s をつけます。
+> I play soccer.|私はサッカーをします。
+> Ken plays soccer.|ケンはサッカーをします。
+= es をつける動詞
+go、do、watch、wash、teach などには es をつけます。
+> She goes to school by bus.|彼女はバスで学校へ行きます。
+> He watches TV.|彼はテレビを見ます。
+= y を i に変える動詞
+study のように「子音の文字＋y」で終わる動詞は、y を i に変えて es をつけます。play のように「母音の文字＋y」なら、s だけです。
+> Emi studies English.|エミは英語を勉強します。
+> Ken plays the piano.|ケンはピアノをひきます。
+= have は has
+have だけは特別で、has になります。
+> He has two dogs.|彼はイヌを2ひき飼っています。
+S1 He plays tennis.|彼はテニスをします。|plays:play,playes,is play|「だれが」が he なので、play に s をつけます。
+S1 She likes cats.|彼女はネコが好きです。|likes:like,is like,are like|「だれが」が she なので、like に s をつけます。
+S1 Ken has a bike.|ケンは自転車を持っています。|has:have,haves,is have|Ken は三人称単数なので、have は has になります。
+S1 My mother drinks tea.|私の母はお茶を飲みます。|drinks:drink,is drink,drinkes|my mother は「私」ではなく別の1人なので、drink に s をつけます。
+S1 I like dogs.|私はイヌが好きです。|like:likes,am like,am|「だれが」が I なので、s はつけません。
+S1 He speaks English well.|彼はじょうずに英語を話します。|speaks:speak,is speak,are speak|he なので speak に s をつけます。
+S2 Emi studies math every day.|エミは毎日数学を勉強します。|studies:study,studys,is study|study は y を i に変えて es をつけます。
+S2 My father watches TV every day.|私の父は毎日テレビを見ます。|watches:watch,watchs,is watch|ch で終わる動詞には es をつけます。
+S2 She goes to the library every week.|彼女は毎週図書館へ行きます。|goes:go,gos,is go|go には es をつけて goes にします。
+S2 Ms. Brown teaches English.|ブラウン先生は英語を教えています。|teaches:teach,teachs,teacher|ch で終わる動詞には es をつけます。
+S2 They play baseball after school.|彼らは放課後に野球をします。|play:plays,are play,playes|they は2人以上なので、s はつけません。
+S2 My sister wants a new dress.|私の姉は新しいドレスをほしがっています。|wants:want,is want,wantes|my sister は三人称単数なので s をつけます。
+S2 He washes his car every week.|彼は毎週車を洗います。|washes:wash,washs,is wash|sh で終わる動詞には es をつけます。
+S3 My brother works in an office.|私の兄は会社で働いています。|works:work,is work,workes|my brother は三人称単数なので s をつけます。
+S3 Ken and Tom like science.|ケンとトムは理科が好きです。|like:likes,is like,are like|Ken and Tom は2人なので、s はつけません。
+S3 My grandfather gets up early.|私の祖父は早く起きます。|gets:get,is get,getes|my grandfather は三人称単数なので s をつけます。
+K1 I play the guitar.|「I」を「He」に変えた文に|He plays the guitar.|He play the guitar.;He is play the guitar.;He playes the guitar.|彼はギターをひきます。|he は三人称単数なので s をつけます。play は「母音の文字＋y」なので s だけです。
+K1 I have a camera.|「I」を「She」に変えた文に|She has a camera.|She have a camera.;She haves a camera.;She is have a camera.|彼女はカメラを持っています。|have は has になります。
+K2 You study history.|「You」を「Emi」に変えた文に|Emi studies history.|Emi study history.;Emi studys history.;Emi is study history.|エミは歴史を勉強します。|study は y を i に変えて es をつけます。
+K2 He cleans his room.|「He」を「They」に、「his」を「their」に変えた文に|They clean their room.|They cleans their room.;They are clean their room.;They cleaning their room.|彼らは部屋をそうじします。|they は2人以上なので s をとります。
+M1 He play soccer.|He plays soccer.|He is play soccer.;He playes soccer.;He are play soccer.|彼はサッカーをします。|he は三人称単数なので、動詞に s が必要です。
+M1 She like music.|She likes music.|She is like music.;She like musics.;She is likes music.|彼女は音楽が好きです。|she のとき、like に s をつけます。music のほうにはつけません。
+M1 I likes apples.|I like apples.|I am like apples.;I am likes apples.;I likes apple.|私はリンゴが好きです。|I は三人称ではないので、動詞に s はつけません。
+M2 Tom have a dog.|Tom has a dog.|Tom haves a dog.;Tom is have a dog.;Tom is a dog.|トムはイヌを飼っています。|Tom は三人称単数なので has を使います。
+M2 My sister gos to school.|My sister goes to school.|My sister go to school.;My sister is go to school.;My sister goies to school.|私の妹は学校へ行きます。|go には es をつけます。
+M2 My friends likes tennis.|My friends like tennis.|My friends is like tennis.;My friend like tennis.;My friends are like tennis.|私の友達たちはテニスが好きです。|friends は2人以上なので、like に s はつけません。
+M2 Ken is reads the newspaper.|Ken reads the newspaper.|Ken read is the newspaper.;Ken is read the newspaper.;Ken reades the newspaper.|ケンは新聞を読みます。|reads が動詞なので is はいりません。
+U1 This is my brother. He likes sports.|Oh, I like sports, too.|Oh, I likes sports, too.;Oh, I am sports, too.;Oh, he like sports, too.|こちらは私の弟です。スポーツが好きです。→ わあ、私もスポーツが好きです。|I のときは like に s をつけません。
+U2 Tell me about your mother.|She teaches music.|She teach music.;She is teach music.;I teaches music.|あなたのお母さんについて教えて。→ 彼女は音楽を教えています。|she なので teach に es をつけます。
+W teach,work,clean,carry,finish,newspaper,park,office,science,history,early,often
+
+# 16 doesn't / Does 〜?
+@ 三人称単数の打ち消す文・たずねる文
+= 「〜しません」
+「だれが」が三人称単数のときは、don't ではなく doesn't（ダズント）を使います。
+> He doesn't like fish.|彼は魚が好きではありません。
+= 動詞は元の形にもどる
+doesn't のあとの動詞には s をつけません。does の es が、s の役目をしているからです。
+> She plays tennis.|彼女はテニスをします。
+> She doesn't play tennis.|彼女はテニスをしません。
+= 「〜しますか」
+文の最初に Does を置きます。このときも、動詞は元の形です。
+> Does Ken have a dog?|ケンはイヌを飼っていますか。
+= 答え方
+Does で聞かれたら、does か doesn't で答えます。名前は he や she に変えます。
+> Does Emi swim? Yes, she does.|エミは泳ぎますか。はい、泳ぎます。
+> Does Ken swim? No, he doesn't.|ケンは泳ぎますか。いいえ、泳ぎません。
+S1 He doesn't eat meat.|彼は肉を食べません。|doesn't:don't,isn't,not|he は三人称単数なので doesn't を使います。
+S1 Does she play the violin?|彼女はバイオリンをひきますか。|Does:Do,Is,Are|she は三人称単数なので Does でたずねます。
+S1 She doesn't like movies.|彼女は映画が好きではありません。|like:likes,is like,liking|doesn't のあとの動詞は元の形です。s はつけません。
+S1 Does Ken have a camera?|ケンはカメラを持っていますか。|have:has,haves,is have|Does を使うと、has は元の形の have にもどります。
+S1 I don't know his job.|私は彼の仕事を知りません。|don't:doesn't,am not,isn't|「だれが」が I なので don't です。his につられて doesn't にしないようにしましょう。
+S2 My brother doesn't study science.|私の弟は理科を勉強しません。|study:studies,studys,is study|doesn't のあとは元の形なので study です。
+S2 Does your father cook dinner?|あなたのお父さんは夕食を作りますか。|Does:Do,Is,Are|your father は三人称単数なので Does を使います。
+S2 This store doesn't have fruit.|この店には果物がありません。|doesn't:don't,isn't,aren't|this store は1つの物なので三人称単数です。
+S2 Do they live in Japan?|彼らは日本に住んでいますか。|Do:Does,Are,Is|they は2人以上なので Do を使います。
+S2 Does Emi go to school by bus?|エミはバスで学校へ行きますか。|go:goes,gos,is go|Does があるので動詞は元の形の go です。
+S3 What does he do after school?|彼は放課後に何をしますか。|does:do,is,are|he なので does を使います。文の終わりのほうの do は「する」という動詞です。
+S3 Where does your aunt work?|あなたのおばさんはどこで働いていますか。|work:works,is work,working|does があるので動詞は元の形です。
+K1 He plays baseball.|否定文に|He doesn't play baseball.|He doesn't plays baseball.;He don't play baseball.;He isn't play baseball.|彼は野球をしません。|doesn't を入れて、plays を元の形の play にもどします。
+K1 She likes vegetables.|疑問文に|Does she like vegetables?|Does she likes vegetables?;Do she like vegetables?;Is she like vegetables?|彼女は野菜が好きですか。|Does を最初に置いて、likes を like にもどします。
+K2 Tom has a computer.|否定文に|Tom doesn't have a computer.|Tom doesn't has a computer.;Tom don't have a computer.;Tom hasn't a computer have.|トムはコンピューターを持っていません。|has は、doesn't のあとで元の形の have にもどります。
+M1 He don't like milk.|He doesn't like milk.|He doesn't likes milk.;He isn't like milk.;He not like milk.|彼は牛乳が好きではありません。|he のときは doesn't です。そのあとの動詞は元の形にします。
+M1 Does she speaks English?|Does she speak English?|Do she speaks English?;Is she speak English?;Does speaks she English?|彼女は英語を話しますか。|Does があるときは、動詞に s をつけません。
+M2 Is your sister play tennis?|Does your sister play tennis?|Do your sister play tennis?;Does your sister plays tennis?;Is your sister plays tennis?|あなたのお姉さんはテニスをしますか。|play は一般動詞なので、Is ではなく Does を使います。
+U1 Does Tom like curry?|Yes, he does.|Yes, he is.;Yes, he do.;Yes, he likes.|トムはカレーが好きですか。→ はい、好きです。|Does で聞かれたら does で答えます。
+U1 Does your mother work?|No, she doesn't.|No, she isn't.;No, she don't.;No, he doesn't.|あなたのお母さんは働いていますか。→ いいえ、働いていません。|your mother は she に変えて、doesn't で答えます。
+U2 What does Emi want?|She wants a new bike.|Yes, she does.;She want a new bike.;She is a new bike.|エミは何がほしいのですか。→ 新しい自転車をほしがっています。|答えの文は she で始まるので、want に s をつけます。
+W meat,vegetable,fruit,movie,store,violin,camera,job
+
+# 17 前置詞
+@ in・on・at・under など、場所と時
+= 名詞の前に置くことば
+in（〜の中に）や on（〜の上に）のようなことばを、前置詞（ぜんちし）といいます。名詞の前に置きます。
+> The cat is in the box.|そのネコは箱の中にいます。
+= 場所を表す
+in は「中に」、on は「くっついて上に」、under は「下に」、by は「そばに」、near は「近くに」です。かべにかかっている物にも on を使います。
+> The book is on the desk.|その本は机の上にあります。
+> The map is on the wall.|その地図はかべにかかっています。
+= 時を表す
+時刻には at、曜日には on、月や季節には in を使います。
+> I get up at six.|私は6時に起きます。
+> I play tennis on Sunday.|私は日曜日にテニスをします。
+> I swim in summer.|私は夏に泳ぎます。
+= そのほか
+with は「〜といっしょに」、for は「〜のために」、by は乗り物の前で「〜で」という意味です。
+> I play with my brother.|私は弟と遊びます。
+> I go to school by train.|私は電車で学校へ行きます。
+S1 My bag is under the table.|私のかばんはテーブルの下にあります。|under:on,in,at|「〜の下に」は under です。
+S1 Your key is in this box.|あなたのかぎはこの箱の中にあります。|in:on,under,at|「〜の中に」は in です。
+S1 I get up at seven.|私は7時に起きます。|at:on,in,to|時刻の前には at を置きます。
+S1 I play tennis on Sunday.|私は日曜日にテニスをします。|on:in,at,to|曜日の前には on を置きます。
+S1 We swim in summer.|私たちは夏に泳ぎます。|in:on,at,to|季節や月の前には in を置きます。
+S2 The clock is on the wall.|その時計はかべにかかっています。|on:in,at,under|かべにくっついているときも on を使います。
+S2 I go to school by train.|私は電車で学校へ行きます。|by:on,in,with|「〜（乗り物）で」は by です。by のあとの乗り物には a や the をつけません。
+S2 She lives near the station.|彼女は駅の近くに住んでいます。|near:under,on,to|「〜の近くに」は near です。
+S2 I study with my friends.|私は友達といっしょに勉強します。|with:to,at,on|「〜といっしょに」は with です。
+S2 My birthday is in May.|私の誕生日は5月です。|in:on,at,to|月の前には in を置きます。
+S3 I take a bath before dinner.|私は夕食の前におふろに入ります。|before:after,on,under|「〜の前に」は before です。take a bath は「おふろに入る」です。
+S3 This is a present for you.|これはあなたへの贈り物です。|for:in,at,on|「〜のための」「〜への」は for です。
+K1 The cat is on the chair.|「いすの下に」という文に|The cat is under the chair.|The cat is the chair under.;The cat under is the chair.;The cat is in the chair.|そのネコはいすの下にいます。|「〜の下に」は under で、名詞の前に置きます。
+K2 I play soccer.|「土曜日に」をつけた文に|I play soccer on Saturday.|I play soccer in Saturday.;I play soccer at Saturday.;I play on Saturday soccer.|私は土曜日にサッカーをします。|曜日には on を使い、文の終わりに置きます。
+K2 I walk in the park.|「母といっしょに」をつけた文に|I walk in the park with my mother.|I walk in the park my mother with.;I walk in the park to my mother.;I walk in the park and with.|私は母といっしょに公園を歩きます。|with は名詞の前に置きます。
+M1 I get up in six.|I get up at six.|I get up on six.;I get at six up.;I get up six at.|私は6時に起きます。|時刻の前は at です。
+M1 The book is the desk on.|The book is on the desk.|The book on is the desk.;The book is at on desk.;On the book is desk.|その本は机の上にあります。|日本語とは逆に、前置詞は名詞の前に置きます。
+M2 We have a party at December.|We have a party in December.|We have a party on December.;We have a party to December.;We have December in a party.|私たちは12月にパーティーをします。|月の前は in です。
+U1 Where is my hat?|It's on the bed.|It's at seven.;It's in May.;Yes, it is.|私のぼうしはどこですか。→ ベッドの上です。|場所を聞かれたので、on the bed と場所を答えます。
+U1 What time do you go to bed?|At ten.|On ten.;In my room.;On Sunday.|あなたは何時にねますか。→ 10時です。|時刻を答えるときは at を使います。
+U2 When is your birthday?|It's in July.|It's on July.;It's at July.;It's in Japan.|あなたの誕生日はいつですか。→ 7月です。|月を答えるときは in を使います。
+W under,near,with,before,after,table,chair,wall,clock,library,train,spring
+
+# 18 現在進行形
+@ 「今〜しています」
+= be動詞＋動詞の ing形
+今していることは、「be動詞＋動詞の ing形」で表します。これを現在進行形（げんざいしんこうけい）といいます。
+> I am reading a book.|私は本を読んでいます。
+> Ken is running.|ケンは走っています。
+= be動詞を忘れない
+am・are・is は「だれが」に合わせて選びます。ing形だけでは文になりません。
+> They are playing soccer.|彼らはサッカーをしています。
+= ing のつけ方
+ふつうは ing をつけるだけです。write は e をとって writing、run や swim は最後の文字を重ねて running、swimming とします。
+> She is writing a letter.|彼女は手紙を書いています。
+> He is swimming.|彼は泳いでいます。
+= たずねる文、打ち消す文
+be動詞の文と同じです。be動詞を前に出す、または be動詞のあとに not を入れます。
+> Are you studying? Yes, I am.|あなたは勉強していますか。はい、しています。
+> I'm not sleeping.|私は眠っていません。
+= いつものことは現在形
+「毎日する」ことには進行形を使いません。「今している」ことだけに使います。
+> I play tennis every day.|私は毎日テニスをします。
+> I am playing tennis now.|私は今テニスをしています。
+S1 I am reading a book now.|私は今本を読んでいます。|reading:read,reads,to read|「今〜している」は be動詞＋ing形です。
+S1 Ken is running in the park.|ケンは公園を走っています。|is:are,am,does|Ken は1人なので is を使います。run は n を重ねて running です。
+S1 They are playing soccer.|彼らはサッカーをしています。|are:is,am,do|they のときの be動詞は are です。
+S1 My sister is sleeping.|私の妹は眠っています。|sleeping:sleep,sleeps,sleepping|be動詞のあとは ing形にします。
+S1 Are you studying now?|あなたは今勉強していますか。|Are:Do,Is,Does|studying があるので、be動詞の Are でたずねます。
+S2 She is writing a letter.|彼女は手紙を書いています。|writing:writeing,write,writes|write は最後の e をとって ing をつけます。
+S2 He is swimming in the river.|彼は川で泳いでいます。|swimming:swiming,swim,swims|swim は最後の m を重ねて ing をつけます。
+S2 I am not watching TV.|私はテレビを見ていません。|not:don't,no,doesn't|進行形の「〜していません」は、be動詞のあとに not を置きます。
+S2 My mother is making a cake.|私の母はケーキを作っています。|making:makeing,make,makes|make は e をとって making にします。
+S2 Is the baby sleeping?|その赤ちゃんは眠っていますか。|Is:Does,Are,Do|sleeping があるので、be動詞の Is を前に出します。
+S3 What are you doing?|あなたは何をしていますか。|doing:do,does,to do|「何をしていますか」は What are you doing? です。
+S3 We are waiting for the bus.|私たちはバスを待っています。|for:to,at,in|「〜を待つ」は wait for 〜 です。
+K1 I play the piano.|「今〜しています」という文に|I am playing the piano.|I playing the piano.;I am play the piano.;I do playing the piano.|私はピアノをひいています。|am を入れて、play を playing にします。
+K1 He is cooking lunch.|疑問文に|Is he cooking lunch?|Does he cooking lunch?;Is he cook lunch?;Do he is cooking lunch?|彼は昼食を作っていますか。|be動詞の is を前に出します。
+K2 They are dancing.|否定文に|They are not dancing.|They don't dancing.;They are not dance.;They not are dancing.|彼らはおどっていません。|are のあとに not を入れます。
+M1 I reading a comic.|I am reading a comic.|I am read a comic.;I do reading a comic.;I reading am a comic.|私は漫画を読んでいます。|進行形には be動詞が必要です。
+M1 He is runing.|He is running.|He is run.;He running.;He is runs.|彼は走っています。|run は最後の n を重ねて running とします。
+M2 Do you listening to music?|Are you listening to music?|Are you listen to music?;Do you are listening to music?;Is you listening to music?|あなたは音楽を聞いていますか。|ing形を使うときは be動詞でたずねます。
+U1 Are you eating lunch?|Yes, I am.|Yes, I do.;Yes, I eating.;Yes, you are.|あなたは昼食を食べているところですか。→ はい、そうです。|Are you で聞かれたら I am で答えます。
+U1 What is Emi doing?|She is taking pictures.|She takes pictures every day.;Yes, she is.;She is a picture.|エミは何をしていますか。→ 写真をとっています。|「今していること」を聞かれたので、進行形で答えます。
+U2 Is Tom studying?|No, he isn't. He is sleeping.|No, he doesn't. He is sleeping.;Yes, he is. He is sleeping.;No, he isn't. He sleeping.|トムは勉強していますか。→ いいえ。眠っています。|Is で聞かれたら isn't で答えます。進行形には be動詞を忘れずに入れます。
+W talk,sleep,wait,take,baby,letter,kitchen,river,long,swim
+
+# 19 一般動詞の過去形
+@ 「〜しました」
+= 動詞に ed
+「〜しました」と昔のことを言うときは、動詞に ed をつけます。この形を過去形（かこけい）といいます。
+> I played tennis yesterday.|私は昨日テニスをしました。
+= he や she でも同じ
+過去形には、三人称単数の s をつけません。I でも he でも同じ形です。
+> She played tennis yesterday.|彼女は昨日テニスをしました。
+= ed のつけ方
+use のように e で終わるなら d だけ、study のように「子音の文字＋y」なら y を i に変えて ed、stop は p を重ねて stopped とします。
+> I used this pen.|私はこのペンを使いました。
+> I studied math.|私は数学を勉強しました。
+= 形が変わる動詞
+go → went、have → had のように、形が大きく変わる動詞があります。よく使うものから覚えましょう。
+> I went to the sea.|私は海へ行きました。
+> I had a good time.|私は楽しい時をすごしました。
+= didn't と Did
+「〜しませんでした」は didn't、「〜しましたか」は Did を使います。どちらのときも、動詞は元の形にもどります。
+> I didn't watch TV.|私はテレビを見ませんでした。
+> Did you go? Yes, I did.|あなたは行きましたか。はい、行きました。
+S1 I played tennis yesterday.|私は昨日テニスをしました。|played:play,plays,am play|yesterday（昨日）のことなので、過去形にします。
+S1 He watched TV last night.|彼は昨夜テレビを見ました。|watched:watches,watch,watchd|昨夜のことなので過去形です。he でも s はつけません。
+S1 I went to the sea last week.|私は先週海へ行きました。|went:go,goed,goes|go の過去形は went です。
+S1 I didn't eat breakfast today.|私は今日朝食を食べませんでした。|didn't:don't,am not,wasn't|「〜しませんでした」は didn't です。
+S1 Did you clean your room?|あなたは部屋をそうじしましたか。|Did:Do,Were,Are|「〜しましたか」は Did でたずねます。
+S2 I studied English last night.|私は昨夜英語を勉強しました。|studied:studyed,study,studies|study は y を i に変えて ed をつけます。
+S2 We had a party last weekend.|私たちはこの前の週末にパーティーをしました。|had:have,haved,has|have の過去形は had です。
+S2 She bought a new hat yesterday.|彼女は昨日新しいぼうしを買いました。|bought:buyed,buys,buy|buy の過去形は bought です。
+S2 He didn't go to school yesterday.|彼は昨日学校へ行きませんでした。|go:went,goes,going|didn't のあとの動詞は元の形です。
+S2 Did you see that movie?|あなたはあの映画を見ましたか。|see:saw,sees,seeing|Did があるので、動詞は元の形の see です。
+S3 I got a letter two days ago.|私は2日前に手紙をもらいました。|ago:last,before,yesterday|「今から〜前に」は 〜 ago です。
+S3 What did you do last Sunday?|あなたはこの前の日曜日に何をしましたか。|did:do,were,are|「しましたか」なので did を使います。文の中の do は「する」という動詞です。
+K1 I visit my aunt.|「昨日〜しました」という文に|I visited my aunt yesterday.|I visit my aunt yesterday.;I am visited my aunt yesterday.;I did visited my aunt yesterday.|私は昨日おばを訪ねました。|visit に ed をつけて過去形にします。
+K1 You enjoyed the party.|疑問文に|Did you enjoy the party?|Did you enjoyed the party?;Do you enjoyed the party?;Were you enjoy the party?|あなたはパーティーを楽しみましたか。|Did を最初に置いて、enjoyed を enjoy にもどします。
+K2 Ken came to the shop.|否定文に|Ken didn't come to the shop.|Ken didn't came to the shop.;Ken doesn't came to the shop.;Ken not came to the shop.|ケンはそのお店に来ませんでした。|didn't のあとは元の形なので、came を come にもどします。
+M1 I didn't went to the zoo.|I didn't go to the zoo.|I don't went to the zoo.;I wasn't go to the zoo.;I didn't goed to the zoo.|私は動物園へ行きませんでした。|didn't のあとの動詞は元の形です。
+M1 I eated an apple yesterday.|I ate an apple yesterday.|I eat an apple yesterday.;I ated an apple yesterday.;I am ate an apple yesterday.|私は昨日リンゴを食べました。|eat の過去形は ate です。ed はつけません。
+M2 Did you met Emi?|Did you meet Emi?|Do you met Emi?;Were you meet Emi?;Did you meeted Emi?|あなたはエミに会いましたか。|Did があるので、動詞は元の形の meet です。
+U1 Did you study last night?|Yes, I did.|Yes, I do.;Yes, I was.;Yes, I studied it did.|あなたは昨夜勉強しましたか。→ はい、しました。|Did で聞かれたら did で答えます。
+U1 Did Tom like the present?|No, he didn't.|No, he doesn't.;No, he wasn't.;No, he didn't like it did.|トムは贈り物を気に入りましたか。→ いいえ、気に入りませんでした。|Did で聞かれたら didn't で答えます。
+U2 Where did you go last Saturday?|I went to a temple.|I go to a temple.;Yes, I did.;I goed to a temple.|あなたはこの前の土曜日にどこへ行きましたか。→ お寺へ行きました。|過去のことを聞かれたので、過去形の went で答えます。
+W buy,enjoy,meet,stay,party,temple,mountain,present,weekend,vacation,last,ago
+
+# 20 be動詞の過去形
+@ was と were
+= am・is → was
+「〜でした」「〜にいました」と昔のことを言うとき、am と is は was になります。
+> I was busy yesterday.|私は昨日忙しかったです。
+> It was sunny.|晴れていました。
+= are → were
+are は were になります。you、we、they のときに使います。
+> We were at the beach.|私たちは浜辺にいました。
+= 「〜ではありませんでした」
+was や were のあとに not を入れます。短くした形は wasn't、weren't です。
+> He wasn't at home.|彼は家にいませんでした。
+= 「〜でしたか」
+was や were を前に出します。答えるときも was や were を使います。
+> Were you tired? Yes, I was.|あなたは疲れていましたか。はい、疲れていました。
+S1 I was busy yesterday.|私は昨日忙しかったです。|was:were,am,did|I のときの過去の be動詞は was です。
+S1 They were at the zoo.|彼らは動物園にいました。|were:was,are,did|they のときは were です。「いました」も be動詞で表します。
+S1 It was rainy last Sunday.|この前の日曜日は雨でした。|was:were,is,did|天気は it で表します。it のときは was です。
+S1 You were late yesterday.|あなたは昨日遅れました。|were:was,are,did|you のときは were です。
+S1 The test was easy.|そのテストは簡単でした。|was:were,did,are|the test は1つなので was です。
+S2 He was not at home then.|彼はそのとき家にいませんでした。|was:were,did,is|he のときは was です。not は was のあとに置きます。
+S2 Were you sick last week?|あなたは先週病気でしたか。|Were:Did,Was,Are|sick は動詞ではないので、be動詞の Were でたずねます。
+S2 Was the movie interesting?|その映画はおもしろかったですか。|Was:Did,Were,Does|the movie は1つで、interesting は動詞ではないので Was です。
+S2 We were in the same class last year.|私たちは昨年同じクラスでした。|were:was,are,did|we のときは were です。
+S2 The books weren't difficult.|それらの本は難しくありませんでした。|weren't:wasn't,didn't,aren't|the books は2さつ以上で、過去のことなので weren't です。
+S3 How was your vacation?|あなたの休みはどうでしたか。|was:were,did,is|your vacation は1つのことなので was です。How は「どう」です。
+S3 Where were you yesterday?|あなたは昨日どこにいましたか。|were:was,did,are|you のときは were です。Where を最初に置きます。
+K1 I am tired.|「昨日〜でした」という文に|I was tired yesterday.|I am tired yesterday.;I did tired yesterday.;I were tired yesterday.|私は昨日疲れていました。|am の過去形は was です。
+K1 It was cold.|否定文に|It was not cold.|It didn't cold.;It not was cold.;It was no cold.|寒くありませんでした。|was のあとに not を入れます。
+K2 They were in the library.|疑問文に|Were they in the library?|Did they in the library?;Was they in the library?;Did they were in the library?|彼らは図書館にいましたか。|were を前に出します。Did は使いません。
+M1 We was happy.|We were happy.|We are was happy.;We did happy.;We was be happy.|私たちはうれしかったです。|we のときは were を使います。
+M1 I was play soccer yesterday.|I played soccer yesterday.|I was soccer yesterday.;I am played soccer yesterday.;I was played soccer yesterday.|私は昨日サッカーをしました。|play という動詞があるので was は使わず、played にします。
+M2 Did you busy yesterday?|Were you busy yesterday?|Was you busy yesterday?;Do you busy yesterday?;Did you were busy yesterday?|あなたは昨日忙しかったですか。|busy は動詞ではないので、Were you 〜? とたずねます。
+U1 Were you at home yesterday?|Yes, I was.|Yes, I were.;Yes, I did.;Yes, I am.|あなたは昨日家にいましたか。→ はい、いました。|Were you で聞かれても、答えは I なので was になります。
+U1 Was the weather good?|No, it wasn't.|No, it didn't.;No, it isn't.;No, it weren't.|天気はよかったですか。→ いいえ、よくありませんでした。|the weather は it に変えて、wasn't で答えます。
+U2 How was the party?|It was great.|Yes, it was.;It is on Sunday.;I was a party.|パーティーはどうでしたか。→ すばらしかったです。|How で聞かれたら、どうだったかを答えます。
+W weather,test,beach,sunny,rainy,cloudy,easy,sick,good,beautiful,young,great
