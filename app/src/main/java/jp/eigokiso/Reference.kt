@@ -1,5 +1,6 @@
 package jp.eigokiso
 
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -7,6 +8,8 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 
 private class Sheet(val name: String, val note: String, val head: List<String>, val rows: List<List<String>>)
@@ -35,16 +38,24 @@ private val sheets = listOf(
         "特別" to WordForms.pasts.keys.joinToString(" ")),
 )
 
-@Composable fun ReferenceScreen(m: AppModel) = Page("早見表", m::home) {
+@Composable fun ReferenceScreen(m: AppModel) = Page("早見表", Pic.REFERENCE, m::home) {
     var no by remember { mutableIntStateOf(0) }
     val s = sheets[no]
     Column(Modifier.weight(1f).verticalScroll(rememberScrollState()), Arrangement.spacedBy(10.dp)) {
-        Choice("表", sheets.mapIndexed { i, x -> i to x.name }, { it == no }) { no = it }
+        Panel { Choice("表", sheets.mapIndexed { i, x -> i to x.name }, { it == no }) { no = it } }
         Note(s.note)
-        Row { for (h in s.head) Box(Modifier.weight(1f)) { Note(h) } }
-        for (r in s.rows) {
-            HorizontalDivider()
-            Row(verticalAlignment = Alignment.CenterVertically) { for (c in r) Box(Modifier.weight(1f)) { if (isJa(c)) Note(c) else En(c, 19) } }
+        // 4列の表は、大きい文字の設定でも語の途中で折れないように、列をそろえて文字を少し小さくする
+        val four = s.head.size == 4
+        val first = if (four) 1f else 1.3f
+        Panel(gap = 0.dp) {
+            Row(Modifier.padding(horizontal = 6.dp, vertical = 4.dp)) { s.head.forEachIndexed { k, h -> Box(Modifier.weight(if (k == 0) first else 1f)) { Note(h) } } }
+            // 1行おきにうすい色をつける
+            s.rows.forEachIndexed { i, row ->
+                Row(
+                    Modifier.fillMaxWidth().background(if (i % 2 == 0) Soft.top else Color.Transparent, RoundedCornerShape(8.dp)).padding(horizontal = 6.dp, vertical = 8.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) { row.forEachIndexed { k, c -> Box(Modifier.weight(if (k == 0) first else 1f)) { if (isJa(c)) Note(c) else En(c, if (four) 17 else 19) } } }
+            }
         }
     }
 }
