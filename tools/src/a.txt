@@ -98,7 +98,7 @@ X He is my friend.|彼は私の友達です。
 X I like Sunday.|私は日曜日が好きです。
 W book,dog,cat,friend,bag,happy
 
-# 4 I am / You are
+# 4 I am / You are（私は・あなたは〜です）
 @ 自分のことや相手のことを言う
 = I am 〜.
 「私は〜です」は I am 〜. と言います。am は「＝（イコール）」のはたらきをします。このなかまを be動詞（ビーどうし）といいます。
@@ -140,7 +140,7 @@ U1 Hello, I am Emi.|Hi, Emi. I'm Ken.|Hi, Ken. I'm Emi.;Goodbye, Emi.;You're Ken
 U2 I'm from Kyoto.|Oh, I'm from Kyoto, too.|Oh, I'm Kyoto, too.;Oh, you're Ken.;Oh, I'm hungry.|私は京都出身です。→ わあ、私も京都出身です。|最後に too をつけると「私も」という意味になります。
 W student,teacher,singer,doctor,player,happy,busy,tired,hungry,sleepy
 
-# 5 This is / He is / She is
+# 5 This is / He is / She is（これは・彼は・彼女は〜です）
 @ 人や物をしょうかいする
 = This is 〜. / That is 〜.
 近くのものは this（これ）、遠くのものは that（あれ）です。どちらも be動詞は is を使います。
@@ -183,7 +183,7 @@ U1 Is he your father?|No, he isn't.|No, he is.;No, she isn't.;No, I'm not.|彼�
 U2 Is Ms. Brown a teacher?|Yes, she is.|Yes, he is.;Yes, it is.;Yes, she does.|ブラウン先生は教師ですか。→ はい、そうです。|Ms. は女の人につけることばなので、she で答えます。
 W father,mother,brother,sister,desk,notebook,picture,flower,bird,nurse
 
-# 6 I'm not / Are you 〜?
+# 6 I'm not / Are you 〜?（〜ではない・〜ですか）
 @ be動詞の打ち消す文・たずねる文と、答え方
 = 「〜ではありません」
 be動詞のすぐあとに not を置くと、「〜ではありません」という文になります。これを否定文（ひていぶん）といいます。
@@ -263,7 +263,7 @@ U1 I like soccer.|Me, too. I play it every day.|Me, too. I play every day it.;Ye
 U2 I have a dog.|Oh, I like dogs very much.|Oh, I am dogs.;Oh, you're a dog.;Oh, I like very dogs.|私はイヌを飼っています。→ わあ、私はイヌがとても好きです。|have は動物を「飼っている」という意味でも使います。
 W like,play,have,study,speak,drink,read,watch,want,music,milk,breakfast,school,water
 
-# 8 don't / Do you 〜?
+# 8 don't / Do you 〜?（〜しない・〜しますか）
 @ 一般動詞の打ち消す文・たずねる文と、答え方
 = 「〜しません」
 一般動詞の文では、動詞の前に don't（ドウント）を置きます。don't は do not を短くした形です。

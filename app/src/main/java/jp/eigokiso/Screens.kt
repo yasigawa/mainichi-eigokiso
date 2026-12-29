@@ -83,7 +83,7 @@ import java.time.YearMonth
                 Art(Pic.LESSON, 34.dp)
                 Column(Modifier.weight(1f, fill = false)) {
                     Text("続きから学ぶ", fontSize = 14.sp, fontWeight = FontWeight.Bold)
-                    Text(mix(m.unitName(next.no)), fontSize = 18.sp, fontWeight = FontWeight.Bold)
+                    Text(mix(wrapTitle(m.unitName(next.no))), fontSize = 18.sp, fontWeight = FontWeight.Bold)
                 }
             }
             Sub("単元の一覧（できた ${m.doneUnits.size}/${m.units.size}）", Pic.UNITS) { m.screen = Screen.UNITS }
@@ -262,7 +262,7 @@ private fun hint(i: Item) = i.q.hint.ifEmpty {
                 when (quiz.mode) {
                     Mode.DAILY -> if (ok) Banner(Good, Pic.CHARA_PASS, "合格", score)
                     else Banner(Bad, Pic.CHARA_FAIL, "不合格", "$score（合格は${Logic.passLine(total, m.settings.percent)}問）" + if (m.passedToday) "\n今日はもう合格しています" else "\nもう一度挑戦しよう")
-                    Mode.CHECK -> if (ok) Banner(Good, Pic.CHARA_PASS, "できた！", "${m.unitName(quiz.unit)}\n$score")
+                    Mode.CHECK -> if (ok) Banner(Good, Pic.CHARA_PASS, "できた！", "${wrapTitle(m.unitName(quiz.unit))}\n$score")
                     else Banner(Bad, Pic.CHARA_PRACTICE, "あと少し", "$score（「できた」は${Logic.passLine(total, 80)}問）\n説明を読み直して、もう一度やってみよう")
                     else -> Banner(Cream, Pic.CHARA_PRACTICE, "${quiz.correct} / $total", quiz.kind)
                 }
@@ -275,7 +275,7 @@ private fun hint(i: Item) = i.q.hint.ifEmpty {
             quiz.mode == Mode.DAILY && !m.passedToday -> "もう一度挑戦する" to { m.startDaily() }
             quiz.mode == Mode.PRACTICE && u != null -> "確認テストへ" to { m.startUnit(u, true) }
             quiz.mode == Mode.CHECK && u != null && !m.passed(quiz) -> "もう一度 確認テスト" to { m.startUnit(u, true) }
-            quiz.mode == Mode.CHECK -> m.nextUnit?.let { n -> "次の単元へ\n${n.title}" to { m.openUnit(n) } }
+            quiz.mode == Mode.CHECK -> m.nextUnit?.let { n -> "次の単元へ\n${wrapTitle(n.title)}" to { m.openUnit(n) } }
             else -> null
         }
         val pic = if (quiz.mode == Mode.CHECK && m.passed(quiz)) Pic.LESSON else if (quiz.mode == Mode.DAILY) Pic.TEST else Pic.DONE
@@ -328,7 +328,7 @@ private fun hint(i: Item) = i.q.hint.ifEmpty {
 
 internal val counts = listOf(10, 20, 30, 50, 100).map { it to "${it}問" }
 
-@Composable internal fun unitChoices(m: AppModel) = listOf(0 to "基本のことば") + m.units.map { it.no to m.unitName(it.no) }
+@Composable internal fun unitChoices(m: AppModel) = listOf(0 to "基本のことば") + m.units.map { it.no to wrapTitle("${m.place(it.no)} ${it.title}") }
 
 @Composable fun PracticeScreen(m: AppModel) = Page("自由に練習", Pic.PRACTICE, m::home) {
     var us by remember { mutableStateOf(m.opened.ifEmpty { setOf(0) }) }

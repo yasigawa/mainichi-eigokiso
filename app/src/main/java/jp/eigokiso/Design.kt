@@ -122,6 +122,9 @@ internal fun mix(text: String) = buildAnnotatedString {
     for (e in english.findAll(text)) addStyle(SpanStyle(fontFamily = FontFamily.Serif), e.range.first, e.range.last + 1)
 }
 
+/** 長い単元名は、日本語の意味の（ の前で改行する。「（〜」の途中で折れると読みにくい */
+internal fun wrapTitle(title: String) = if (title.length > 14) title.replace("（", "\n（") else title
+
 /** 英語は、大文字の I と小文字の l を見分けやすい書体で出す */
 @Composable internal fun En(text: String, size: Int = 20, modifier: Modifier = Modifier, bold: Boolean = true, color: Color = Color.Unspecified, center: Boolean = false) =
     Text(

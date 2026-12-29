@@ -1,6 +1,6 @@
 {
 "unit":5,
-"title":"This is / He is / She is",
+"title":"This is / He is / She is（これは・彼は・彼女は〜です）",
 "sub":"人や物をしょうかいする",
 "pages":[
 {"title": "This is 〜. / That is 〜.", "body": "近くのものは this（これ）、遠くのものは that（あれ）です。どちらも be動詞は is を使います。", "examples": [{"en": "This is my desk.", "ja": "これは私の机です。"}, {"en": "That is a bird.", "ja": "あれは鳥です。"}]},

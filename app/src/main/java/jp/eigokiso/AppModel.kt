@@ -64,7 +64,7 @@ class AppModel(app: Application) : AndroidViewModel(app) {
     private val byId = all.associateBy { it.id }
     /** 画面に出す番号。データの番号ではなく、すすめる順 */
     fun place(no: Int) = units.indexOfFirst { it.no == no } + 1
-    fun unitName(no: Int) = if (no == 0) "基本のことば" else "${place(no)} ${unitOf[no]?.title}"
+    fun unitName(no: Int) = if (no == 0) "基本のことば" else "単元${place(no)}　${unitOf[no]?.title}"
 
     private val sounds = SoundPool.Builder().setMaxStreams(2).setAudioAttributes(
         AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_GAME)

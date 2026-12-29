@@ -27,7 +27,7 @@ import kotlinx.coroutines.launch
             Raised({ m.openUnit(u) }, tone, Modifier.fillMaxWidth(), arrangement = Arrangement.spacedBy(10.dp)) {
                 Number(m.place(u.no), tone)
                 Column(Modifier.weight(1f).padding(vertical = 2.dp)) {
-                    En(u.title, 18)
+                    En(wrapTitle(u.title), 18)
                     Note(u.sub)
                     m.lessonOf[u.no]?.takeIf { it.isNotEmpty() }?.let { Note("教科書のめやす: $it") }
                 }
@@ -52,7 +52,7 @@ import kotlinx.coroutines.launch
     Page("単元 ${m.place(u.no)}", Pic.UNITS, m::back) {
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()), Arrangement.spacedBy(12.dp)) {
             Panel(gap = 6.dp) {
-                En(u.title, 27, color = Brown)
+                En(wrapTitle(u.title), 27, color = Brown)
                 Text(mix(u.sub), fontSize = 17.sp)
                 if (done) Badge("できた", Good, Pic.DONE)
             }
@@ -80,7 +80,7 @@ import kotlinx.coroutines.launch
     val pager = rememberPagerState { u.pages.size }
     val scope = rememberCoroutineScope()
     val last = pager.currentPage == u.pages.size - 1
-    Page(u.title, Pic.LESSON, m::back) {
+    Page(u.title.substringBefore("（"), Pic.LESSON, m::back) {
         LinearProgressIndicator({ (pager.currentPage + 1) / u.pages.size.toFloat() }, Modifier.fillMaxWidth().height(8.dp), Orange, Color.White, drawStopIndicator = {})
         HorizontalPager(pager, Modifier.weight(1f), pageSpacing = 20.dp, verticalAlignment = Alignment.Top) { i ->
             val p = u.pages[i]

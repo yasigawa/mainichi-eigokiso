@@ -1,4 +1,4 @@
-# 11 can
+# 11 can（〜できる）
 @ できること、たのみごと
 = can は「〜できる」
 動詞の前に can を置くと、「〜できます」という意味になります。can のあとの動詞は、いつも元の形です。
@@ -221,7 +221,7 @@ U1 This is my brother. He likes sports.|Oh, I like sports, too.|Oh, I likes spor
 U2 Tell me about your mother.|She teaches music.|She teach music.;She is teach music.;I teaches music.|あなたのお母さんについて教えて。→ 彼女は音楽を教えています。|she なので teach に es をつけます。
 W teach,work,clean,carry,finish,newspaper,park,office,science,history,early,often
 
-# 16 doesn't / Does 〜?
+# 16 doesn't / Does 〜?（彼は〜しない・〜しますか）
 @ 三人称単数の打ち消す文・たずねる文
 = 「〜しません」
 「だれが」が三人称単数のときは、don't ではなく doesn't（ダズント）を使います。
