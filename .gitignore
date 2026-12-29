@@ -5,6 +5,7 @@ local.properties
 .idea/
 __pycache__/
 # 絵の元データ（大きいので載せない。縮めたものが assets/pic にある）
+絵/mainichi_eigo_images_11*
 絵/*.png
 絵/*.jpg
 絵/*.jpeg
